@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d19">
+    <title>CyberShield AI | Security Operations Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">🛡</div>
+            <div>
+                <h2>CyberShield</h2>
+                <span>AI SECURITY CENTER</span>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+        <nav class="navigation">
+            <a href="#overview" class="nav-link active">▦ <span>Overview</span></a>
+            <a href="#monitoring" class="nav-link">◉ <span>Live Monitoring</span></a>
+            <a href="#analytics" class="nav-link">▥ <span>Analytics</span></a>
+            <a href="#events" class="nav-link">◷ <span>Security Events</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-status">
+                <span class="pulse-dot"></span>
+                <div>
+                    <strong>Protection Active</strong>
+                    <small>Local system monitoring</small>
+                </div>
+            </div>
+            <div class="version">CYBERSHIELD AI v1.0</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Security Overview</h1>
+                <p>Your CyberShield AI command center.</p>
+            </div>
+            <div class="topbar-right">
+                <div class="live-indicator">
+                    <span class="pulse-dot"></span>
+                    SYSTEM LIVE
+                </div>
+                <div class="user-avatar">CS</div>
+            </div>
+        </header>
+
+        <!-- OVERVIEW -->
+        <section class="dashboard-section" id="overview">
+            <section class="welcome-banner">
+                <div class="welcome-content">
+                    <span class="eyebrow">SECURITY OPERATIONS CENTER</span>
+                    <h2>Your security.<br>One command center.</h2>
+                    <p>CyberShield AI is monitoring Windows security events and detecting suspicious login patterns.</p>
+                    <a href="#monitoring" class="welcome-link nav-link">Explore monitoring →</a>
+                </div>
+                <div class="shield-art">🛡️</div>
+            </section>
+
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Alerts</span>
+                        <span class="stat-icon blue">⚑</span>
+                    </div>
+                    <h2 id="alert-count">{{ alerts|length }}</h2>
+                    <small>Stored security alerts</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Windows Events</span>
+                        <span class="stat-icon purple">◈</span>
+                    </div>
+                    <h2 id="event-count">--</h2>
+                    <small>Retrieved security events</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Threats Detected</span>
+                        <span class="stat-icon red">⚠</span>
+                    </div>
+                    <h2 id="threat-count">0</h2>
+                    <small>Detection engine results</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>System Status</span>
+                        <span class="stat-icon green">✓</span>
+                    </div>
+                    <h2 id="system-status">Checking...</h2>
+                    <small id="system-time">Connecting...</small>
+                </article>
+            </section>
+
+            <section class="panel ai-threat-panel" id="ai-threat-intelligence">
+                <div class="panel-header">
+                    <div>
+                        <span class="eyebrow">MACHINE LEARNING</span>
+                        <h3>AI Threat Intelligence</h3>
+                        <p>Experimental login activity classification</p>
+                    </div>
+                    <span class="live-badge" id="ml-model-status">Checking Model...</span>
+                </div>
+
+                <div class="ai-threat-grid">
+                    <div class="ai-threat-metric">
+                        <span>Latest Prediction</span>
+                        <strong id="ml-prediction">Waiting for data...</strong>
+                    </div>
+                    <div class="ai-threat-metric">
+                        <span>Model Confidence</span>
+                        <strong id="ml-confidence">--</strong>
+                    </div>
+                    <div class="ai-threat-metric">
+                        <span>Events Analyzed</span>
+                        <strong id="ml-events-analyzed">0</strong>
+                    </div>
+                    <div class="ai-threat-metric">
+                        <span>Analysis Window</span>
+                        <strong id="ml-time-window">5 minutes</strong>
+                    </div>
+                </div>
+
+                <p class="ai-threat-message" id="ml-status-message">
+                    Waiting for the first ML analysis.
+                </p>
+                <p class="severity-note">
+                    Advisory only: this experimental model was trained on synthetic data.
+                    Predictions are not proof of an actual attack.
+                </p>
+            </section>
+
+            <!-- CYBERSHIELD NETWORK VISUALIZATION -->
+            <section class="panel threat-map-panel">
+                <div class="panel-header">
+                    <div>
+                        <span class="eyebrow">NETWORK INTELLIGENCE</span>
+                        <h3>Global Network Overview</h3>
+                        <p>Illustrative network visualization · Local Windows telemetry</p>
+                    </div>
+                    <span class="map-status"><span class="pulse-dot"></span> VISUALIZATION ACTIVE</span>
+                </div>
+
+                <div class="threat-map">
+                    <div class="map-grid"></div>
+                    <svg class="network-globe" viewBox="0 0 900 390" role="img" aria-label="Illustrative connected network globe">
+                        <defs>
+                            <radialGradient id="globeFill">
+                                <stop offset="0%" stop-color="#173b65" stop-opacity=".58"/>
+                                <stop offset="100%" stop-color="#071426" stop-opacity=".12"/>
+                            </radialGradient>
+                            <linearGradient id="routeGlow">
+                                <stop offset="0%" stop-color="#35c6e8" stop-opacity=".08"/>
+                                <stop offset="50%" stop-color="#35c6e8" stop-opacity=".9"/>
+                                <stop offset="100%" stop-color="#9477ff" stop-opacity=".12"/>
+                            </linearGradient>
+                        </defs>
+                        <ellipse cx="450" cy="195" rx="355" ry="158" fill="url(#globeFill)" stroke="#35c6e8" stroke-opacity=".22"/>
+                        <ellipse cx="450" cy="195" rx="245" ry="158" fill="none" stroke="#35c6e8" stroke-opacity=".2"/>
+                        <ellipse cx="450" cy="195" rx="115" ry="158" fill="none" stroke="#35c6e8" stroke-opacity=".18"/>
+                        <ellipse cx="450" cy="195" rx="355" ry="72" fill="none" stroke="#35c6e8" stroke-opacity=".18"/>
+                        <ellipse cx="450" cy="195" rx="355" ry="120" fill="none" stroke="#35c6e8" stroke-opacity=".13"/>
+                        <path d="M130 160 Q280 40 450 195 T770 170" fill="none" stroke="url(#routeGlow)" stroke-width="2"/>
+                        <path d="M210 280 Q440 80 680 255" fill="none" stroke="url(#routeGlow)" stroke-width="1.5"/>
+                        <path d="M290 75 Q450 350 620 90" fill="none" stroke="#9477ff" stroke-opacity=".45" stroke-width="1.5"/>
+                        <g class="network-node">
+                            <circle cx="130" cy="160" r="5"/>
+                            <circle cx="290" cy="95" r="5"/>
+                            <circle cx="450" cy="195" r="7"/>
+                            <circle cx="620" cy="105" r="5"/>
+                            <circle cx="770" cy="170" r="5"/>
+                            <circle cx="680" cy="255" r="5"/>
+                            <circle cx="210" cy="280" r="5"/>
+                        </g>
+                        <circle class="network-signal" cx="130" cy="160" r="11"/>
+                        <circle class="network-signal delay-one" cx="620" cy="105" r="11"/>
+                        <circle class="network-signal delay-two" cx="680" cy="255" r="11"/>
+                    </svg>
+                    <div class="map-caption">Illustrative network paths — not live global attack locations.</div>
+                </div>
+
+                <div class="map-legend">
+                    <span><i class="legend-dot cyan"></i> Network nodes</span>
+                    <span><i class="legend-dot purple"></i> Connection paths</span>
+                    <span><i class="legend-dot green"></i> Local monitoring</span>
+                </div>
+            </section>
+            <section class="content-grid">
+                <div class="panel monitoring-panel">
+                    <div class="panel-header">
+                        <div>
+                            <span class="eyebrow">SYSTEM PROTECTION</span>
+                            <h3>Live Threat Monitoring</h3>
+                        </div>
+                        <span class="live-badge">● LIVE</span>
+                    </div>
+                    <div class="monitoring-content">
+                        <div class="monitor-visual">
+                            <div class="orbit orbit-one"></div>
+                            <div class="orbit orbit-two"></div>
+                            <div class="monitor-core">🛡️</div>
+                        </div>
+                        <div class="monitor-info">
+                            <h3 id="monitor-status">Monitoring Active</h3>
+                            <p>CyberShield is checking Windows failed-login records.</p>
+                            <div class="monitor-detail">
+                                <span>Monitoring interval</span>
+                                <strong>5 seconds</strong>
+                            </div>
+                            <div class="monitor-detail">
+                                <span>Detection window</span>
+                                <strong>5 minutes</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel severity-panel">
+                    <div class="panel-header">
+                        <div>
+                            <span class="eyebrow">THREAT INTELLIGENCE</span>
+                            <h3>Threat Severity</h3>
+                        </div>
+                    </div>
+                    <div class="severity-list">
+                        <div class="severity-item">
+                            <span><i class="severity-dot critical"></i>Critical</span>
+                            <strong id="critical-count">0</strong>
+                        </div>
+                        <div class="severity-item">
+                            <span><i class="severity-dot high"></i>High</span>
+                            <strong id="high-count">0</strong>
+                        </div>
+                        <div class="severity-item">
+                            <span><i class="severity-dot medium"></i>Medium</span>
+                            <strong id="medium-count">0</strong>
+                        </div>
+                        <div class="severity-item">
+                            <span><i class="severity-dot low"></i>Low</span>
+                            <strong id="low-count">0</strong>
+                        </div>
+                    </div>
+                    <p class="severity-note">Counts update from alerts currently loaded in the dashboard.</p>
+                </div>
+            </section>
+
+            <section class="panel alerts-panel">
+                <div class="panel-header">
+                    <div>
+                        <span class="eyebrow">SECURITY INTELLIGENCE</span>
+                        <h3>Security Alerts</h3>
+                    </div>
+                    <span class="alert-counter" id="alert-counter">{{ alerts|length }} Alerts</span>
+                </div>
+
+                <div id="alert-list" class="alert-list">
+                    {% for alert in alerts %}
+                    <article class="alert">
+                        <div class="alert-indicator"></div>
+                        <div class="alert-content">
+                            <h4>{{ alert.type }}</h4>
+                            <p>{{ alert.message }}</p>
+                            <div class="risk-details">
+                                <span>Severity: {{ alert.severity }}</span>
+                                <span>Risk Score:
+                                    {% if alert.risk_score is not none %}
+                                        {{ alert.risk_score }}/100
+                                    {% else %}
+                                        Not available
+                                    {% endif %}
+                                </span>
+                                <span>Risk Level: {{ alert.risk_level or "Not available" }}</span>
+                            </div>
+                            <small>{{ alert.created_at }}</small>
+                        </div>
+                    </article>
+                    {% endfor %}
+
+                    {% if not alerts %}
+                    <p id="empty-alerts" class="empty-state">No alerts yet.</p>
+                    {% endif %}
+                </div>
+            </section>
+        </section>
+
+        <!-- MONITORING -->
+        <section class="dashboard-section hidden" id="monitoring">
+            <div class="section-intro">
+                <span class="eyebrow">REAL-TIME DEFENSE</span>
+                <h2>Live Threat Monitoring</h2>
+                <p>Windows Security Event ID 4625</p>
+            </div>
+
+            <div class="panel monitoring-panel">
+                <div class="panel-header">
+                    <div>
+                        <span class="eyebrow">MONITORING ENGINE</span>
+                        <h3>Windows Security Monitor</h3>
+                    </div>
+                    <span class="live-badge">● LIVE</span>
+                </div>
+                <div class="monitoring-content">
+                    <div class="monitor-visual">
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="monitor-core">🛡️</div>
+                    </div>
+                    <div class="monitor-info">
+                        <h3>Monitoring Active</h3>
+                        <p>CyberShield is checking Windows failed-login records.</p>
+                        <div class="monitor-detail">
+                            <span>Monitoring interval</span>
+                            <strong>5 seconds</strong>
+                        </div>
+                        <div class="monitor-detail">
+                            <span>Detection window</span>
+                            <strong>5 minutes</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <span>Critical Threats</span>
+                    <h2>0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>High Threats</span>
+                    <h2>0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>Medium Threats</span>
+                    <h2>0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>Low Threats</span>
+                    <h2>0</h2>
+                </article>
+            </div>
+        </section>
+
+       
+        <!-- ANALYTICS -->
+        <section class="dashboard-section hidden" id="analytics">
+            <div class="section-intro">
+                <span class="eyebrow">DATA & INTELLIGENCE</span>
+                <h2>Security Analytics</h2>
+                <p>Historical security intelligence and risk insights.</p>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <span>Total Alerts</span>
+                    <h2 id="analytics-total">0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>Critical Alerts</span>
+                    <h2 id="analytics-critical">0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>High Alerts</span>
+                    <h2 id="analytics-high">0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>Unique Sources</span>
+                    <h2 id="analytics-sources">0</h2>
+                </article>
+            </div>
+
+            <div class="analytics-status" id="analytics-status">
+                Waiting for analytics...
+            </div>
+
+            <div class="section-intro">
+                <span class="eyebrow">RISK INTELLIGENCE</span>
+                <h2>Risk Score Analytics</h2>
+                <p>Rule-based risk assessment of detected security alerts.</p>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <span>Average Risk Score</span>
+                    <h2 id="average-risk-score">0.0</h2>
+                    <small>Out of 100</small>
+                </article>
+                <article class="stat-card">
+                    <span>Scored Alerts</span>
+                    <h2 id="scored-alerts">0</h2>
+                    <small>Alerts with risk scores</small>
+                </article>
+                <article class="stat-card">
+                    <span>Critical Risk</span>
+                    <h2 id="risk-critical-count">0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>High Risk</span>
+                    <h2 id="risk-high-count">0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>Medium Risk</span>
+                    <h2 id="risk-medium-count">0</h2>
+                </article>
+                <article class="stat-card">
+                    <span>Low Risk</span>
+                    <h2 id="risk-low-count">0</h2>
+                </article>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="panel chart-panel">
+                    <div class="panel-header">
+                        <div>
+                            <span class="eyebrow">DISTRIBUTION</span>
+                            <h3>Severity Overview</h3>
+                        </div>
+                    </div>
+                    <div id="severity-chart" class="chart-area"></div>
+                </div>
+
+                <div class="panel chart-panel">
+                    <div class="panel-header">
+                        <div>
+                            <span class="eyebrow">SOURCE INTELLIGENCE</span>
+                            <h3>Top Sources</h3>
+                        </div>
+                    </div>
+                    <div id="sources-chart" class="chart-area"></div>
+                </div>
+
+                <div class="panel chart-panel chart-wide">
+                    <div class="panel-header">
+                        <div>
+                            <span class="eyebrow">HISTORICAL ACTIVITY</span>
+                            <h3>Security Trends</h3>
+                        </div>
+                    </div>
+                    <div id="trends-chart" class="chart-area trend-chart"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECURITY EVENTS -->
+        <section class="dashboard-section hidden" id="events">
+            <div class="section-intro">
+                <span class="eyebrow">WINDOWS SECURITY LOG</span>
+                <h2>Security Events</h2>
+                <p>Latest Windows failed-login records (Event ID 4625).</p>
+            </div>
+
+            <div class="events-panel">
+                <div class="panel-header">
+                    <div>
+                        <span class="eyebrow">EVENT MONITORING</span>
+                        <h3>Windows Security Events</h3>
+                        <p>Automatically refreshed every 5 seconds.</p>
+                    </div>
+                    <span class="live-badge">LIVE</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Event</th>
+                                <th>Source IP</th>
+                                <th>Account</th>
+                                <th>Event ID</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="event-table">
+                            <tr>
+                                <td colspan="6" class="empty-state">
+                                    Waiting for Windows events...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            © 2026 CyberShield AI · Defensive Security Monitoring Platform
+        </footer>
+
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

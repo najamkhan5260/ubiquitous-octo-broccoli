@@ -1,0 +1,3001 @@
+failed_attempts,unique_accounts,unique_source_ips,time_window_minutes,attempts_per_minute,label
+28,4,1,5,5.6,Brute Force
+2,2,2,5,0.4,Normal
+9,1,3,5,1.8,Suspicious
+30,3,3,5,6.0,Brute Force
+12,1,2,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+20,3,1,5,4.0,Brute Force
+3,3,3,5,0.6,Suspicious
+2,1,2,5,0.4,Normal
+6,2,1,5,1.2,Suspicious
+8,5,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+5,5,1,5,1.0,Suspicious
+10,4,1,5,2.0,Brute Force
+30,3,3,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+11,1,2,5,2.2,Brute Force
+22,4,2,5,4.4,Brute Force
+14,2,1,5,2.8,Brute Force
+2,1,1,5,0.4,Normal
+17,2,2,5,3.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+30,3,2,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+23,1,3,5,4.6,Brute Force
+7,3,3,5,1.4,Suspicious
+4,1,2,5,0.8,Suspicious
+3,1,3,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+22,4,2,5,4.4,Brute Force
+23,1,1,5,4.6,Brute Force
+27,3,1,5,5.4,Brute Force
+7,1,3,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+25,4,3,5,5.0,Brute Force
+25,3,2,5,5.0,Brute Force
+12,3,1,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+14,2,3,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+4,4,2,5,0.8,Suspicious
+2,1,2,5,0.4,Normal
+7,4,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+12,2,3,5,2.4,Brute Force
+2,2,1,5,0.4,Normal
+23,3,3,5,4.6,Brute Force
+3,3,3,5,0.6,Suspicious
+4,2,1,5,0.8,Suspicious
+30,4,2,5,6.0,Brute Force
+9,4,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+10,4,1,5,2.0,Brute Force
+15,4,3,5,3.0,Brute Force
+2,2,2,5,0.4,Normal
+22,2,1,5,4.4,Brute Force
+8,3,2,5,1.6,Suspicious
+5,3,1,5,1.0,Suspicious
+7,2,3,5,1.4,Suspicious
+6,1,1,5,1.2,Suspicious
+8,5,1,5,1.6,Suspicious
+5,2,1,5,1.0,Suspicious
+8,2,3,5,1.6,Suspicious
+5,1,2,5,1.0,Suspicious
+6,4,3,5,1.2,Suspicious
+20,3,1,5,4.0,Brute Force
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+4,2,3,5,0.8,Suspicious
+5,5,3,5,1.0,Suspicious
+9,2,1,5,1.8,Suspicious
+15,3,1,5,3.0,Brute Force
+8,4,3,5,1.6,Suspicious
+28,4,2,5,5.6,Brute Force
+2,2,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+24,1,1,5,4.8,Brute Force
+23,2,2,5,4.6,Brute Force
+6,4,2,5,1.2,Suspicious
+21,3,1,5,4.2,Brute Force
+2,2,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+19,4,2,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+3,2,3,5,0.6,Suspicious
+2,1,2,5,0.4,Normal
+7,2,3,5,1.4,Suspicious
+3,3,1,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+12,1,1,5,2.4,Brute Force
+7,2,1,5,1.4,Suspicious
+16,1,1,5,3.2,Brute Force
+2,2,1,5,0.4,Normal
+7,1,3,5,1.4,Suspicious
+5,5,2,5,1.0,Suspicious
+23,1,2,5,4.6,Brute Force
+9,2,2,5,1.8,Suspicious
+24,3,2,5,4.8,Brute Force
+5,4,3,5,1.0,Suspicious
+27,4,1,5,5.4,Brute Force
+9,1,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+4,2,2,5,0.8,Suspicious
+4,1,2,5,0.8,Suspicious
+26,1,2,5,5.2,Brute Force
+8,3,2,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+3,1,2,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+9,4,3,5,1.8,Suspicious
+30,1,2,5,6.0,Brute Force
+2,1,1,5,0.4,Normal
+3,3,2,5,0.6,Suspicious
+8,4,3,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+22,3,1,5,4.4,Brute Force
+4,1,3,5,0.8,Suspicious
+28,3,3,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+20,3,1,5,4.0,Brute Force
+1,1,1,5,0.2,Normal
+19,1,3,5,3.8,Brute Force
+7,4,2,5,1.4,Suspicious
+21,1,2,5,4.2,Brute Force
+2,2,2,5,0.4,Normal
+11,4,1,5,2.2,Brute Force
+16,2,3,5,3.2,Brute Force
+7,2,1,5,1.4,Suspicious
+12,1,3,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+6,2,1,5,1.2,Suspicious
+25,2,3,5,5.0,Brute Force
+21,4,1,5,4.2,Brute Force
+21,3,1,5,4.2,Brute Force
+25,3,3,5,5.0,Brute Force
+18,1,3,5,3.6,Brute Force
+2,1,1,5,0.4,Normal
+29,2,3,5,5.8,Brute Force
+25,3,1,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+16,2,2,5,3.2,Brute Force
+9,2,1,5,1.8,Suspicious
+5,5,1,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+5,3,2,5,1.0,Suspicious
+10,1,1,5,2.0,Brute Force
+5,3,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+22,4,2,5,4.4,Brute Force
+6,3,1,5,1.2,Suspicious
+29,1,2,5,5.8,Brute Force
+11,4,3,5,2.2,Brute Force
+4,3,1,5,0.8,Suspicious
+8,3,2,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+7,5,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+26,1,1,5,5.2,Brute Force
+1,1,1,5,0.2,Normal
+8,3,1,5,1.6,Suspicious
+28,3,3,5,5.6,Brute Force
+8,2,3,5,1.6,Suspicious
+24,4,1,5,4.8,Brute Force
+18,1,2,5,3.6,Brute Force
+21,2,2,5,4.2,Brute Force
+3,2,1,5,0.6,Suspicious
+2,2,2,5,0.4,Normal
+15,4,3,5,3.0,Brute Force
+7,5,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+6,1,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+28,4,1,5,5.6,Brute Force
+11,4,3,5,2.2,Brute Force
+7,2,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+23,3,2,5,4.6,Brute Force
+17,2,1,5,3.4,Brute Force
+4,4,3,5,0.8,Suspicious
+13,4,3,5,2.6,Brute Force
+18,4,1,5,3.6,Brute Force
+8,5,2,5,1.6,Suspicious
+30,1,3,5,6.0,Brute Force
+24,4,1,5,4.8,Brute Force
+3,1,3,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+24,4,2,5,4.8,Brute Force
+7,2,2,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+6,2,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+8,4,2,5,1.6,Suspicious
+26,3,2,5,5.2,Brute Force
+28,3,2,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+17,4,2,5,3.4,Brute Force
+1,1,1,5,0.2,Normal
+5,5,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+24,3,2,5,4.8,Brute Force
+8,3,1,5,1.6,Suspicious
+29,2,2,5,5.8,Brute Force
+2,2,1,5,0.4,Normal
+5,4,2,5,1.0,Suspicious
+8,4,2,5,1.6,Suspicious
+6,3,3,5,1.2,Suspicious
+28,3,1,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+4,1,2,5,0.8,Suspicious
+7,5,1,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+10,3,1,5,2.0,Brute Force
+7,3,3,5,1.4,Suspicious
+10,1,3,5,2.0,Brute Force
+6,5,3,5,1.2,Suspicious
+3,1,1,5,0.6,Suspicious
+6,5,3,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+20,4,1,5,4.0,Brute Force
+23,3,3,5,4.6,Brute Force
+10,2,3,5,2.0,Brute Force
+16,3,3,5,3.2,Brute Force
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+4,1,1,5,0.8,Suspicious
+8,2,2,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+30,1,3,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+5,2,1,5,1.0,Suspicious
+4,2,3,5,0.8,Suspicious
+28,1,2,5,5.6,Brute Force
+15,4,1,5,3.0,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+15,2,3,5,3.0,Brute Force
+5,5,1,5,1.0,Suspicious
+12,4,1,5,2.4,Brute Force
+2,1,1,5,0.4,Normal
+20,1,2,5,4.0,Brute Force
+17,4,1,5,3.4,Brute Force
+6,3,2,5,1.2,Suspicious
+29,3,3,5,5.8,Brute Force
+11,1,2,5,2.2,Brute Force
+2,1,2,5,0.4,Normal
+28,3,2,5,5.6,Brute Force
+9,3,1,5,1.8,Suspicious
+5,5,1,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+9,4,1,5,1.8,Suspicious
+26,1,3,5,5.2,Brute Force
+28,2,3,5,5.6,Brute Force
+9,3,2,5,1.8,Suspicious
+24,1,2,5,4.8,Brute Force
+23,2,2,5,4.6,Brute Force
+15,3,2,5,3.0,Brute Force
+2,1,2,5,0.4,Normal
+6,3,2,5,1.2,Suspicious
+7,5,3,5,1.4,Suspicious
+6,3,2,5,1.2,Suspicious
+8,4,3,5,1.6,Suspicious
+29,4,3,5,5.8,Brute Force
+11,3,2,5,2.2,Brute Force
+9,3,1,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+7,1,1,5,1.4,Suspicious
+7,2,2,5,1.4,Suspicious
+8,4,2,5,1.6,Suspicious
+8,5,3,5,1.6,Suspicious
+9,1,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+26,3,2,5,5.2,Brute Force
+27,3,1,5,5.4,Brute Force
+28,1,3,5,5.6,Brute Force
+2,1,1,5,0.4,Normal
+17,1,1,5,3.4,Brute Force
+14,1,2,5,2.8,Brute Force
+7,3,1,5,1.4,Suspicious
+29,4,1,5,5.8,Brute Force
+8,1,1,5,1.6,Suspicious
+21,4,1,5,4.2,Brute Force
+5,1,3,5,1.0,Suspicious
+8,1,1,5,1.6,Suspicious
+4,2,1,5,0.8,Suspicious
+5,3,3,5,1.0,Suspicious
+3,3,3,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+4,3,2,5,0.8,Suspicious
+2,2,1,5,0.4,Normal
+19,3,3,5,3.8,Brute Force
+3,2,2,5,0.6,Suspicious
+3,1,2,5,0.6,Suspicious
+12,2,3,5,2.4,Brute Force
+2,1,2,5,0.4,Normal
+3,3,2,5,0.6,Suspicious
+8,3,1,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+22,3,1,5,4.4,Brute Force
+2,2,1,5,0.4,Normal
+23,3,2,5,4.6,Brute Force
+30,1,1,5,6.0,Brute Force
+26,4,2,5,5.2,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,4,3,5,1.6,Suspicious
+20,2,2,5,4.0,Brute Force
+13,1,1,5,2.6,Brute Force
+6,4,1,5,1.2,Suspicious
+17,3,1,5,3.4,Brute Force
+6,1,1,5,1.2,Suspicious
+22,2,2,5,4.4,Brute Force
+2,1,2,5,0.4,Normal
+23,4,2,5,4.6,Brute Force
+2,1,1,5,0.4,Normal
+8,3,2,5,1.6,Suspicious
+3,2,1,5,0.6,Suspicious
+3,3,3,5,0.6,Suspicious
+8,4,3,5,1.6,Suspicious
+4,4,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+23,3,2,5,4.6,Brute Force
+9,1,1,5,1.8,Suspicious
+10,4,2,5,2.0,Brute Force
+24,3,3,5,4.8,Brute Force
+2,1,1,5,0.4,Normal
+7,2,2,5,1.4,Suspicious
+16,4,2,5,3.2,Brute Force
+5,5,2,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+30,1,1,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+30,1,2,5,6.0,Brute Force
+6,3,1,5,1.2,Suspicious
+4,3,2,5,0.8,Suspicious
+14,1,2,5,2.8,Brute Force
+28,2,1,5,5.6,Brute Force
+8,1,1,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+11,4,3,5,2.2,Brute Force
+1,1,1,5,0.2,Normal
+6,3,1,5,1.2,Suspicious
+5,4,1,5,1.0,Suspicious
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,1,3,5,1.4,Suspicious
+8,5,1,5,1.6,Suspicious
+24,1,2,5,4.8,Brute Force
+13,3,2,5,2.6,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+28,2,1,5,5.6,Brute Force
+4,1,1,5,0.8,Suspicious
+7,1,3,5,1.4,Suspicious
+16,2,3,5,3.2,Brute Force
+2,2,2,5,0.4,Normal
+7,4,1,5,1.4,Suspicious
+6,5,3,5,1.2,Suspicious
+11,3,2,5,2.2,Brute Force
+26,3,1,5,5.2,Brute Force
+1,1,1,5,0.2,Normal
+14,2,1,5,2.8,Brute Force
+5,5,3,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+14,2,3,5,2.8,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+27,4,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+5,5,3,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+7,1,3,5,1.4,Suspicious
+7,3,2,5,1.4,Suspicious
+8,4,2,5,1.6,Suspicious
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+8,3,2,5,1.6,Suspicious
+12,3,1,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+13,4,3,5,2.6,Brute Force
+2,1,1,5,0.4,Normal
+19,1,1,5,3.8,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,3,2,5,1.4,Suspicious
+30,3,2,5,6.0,Brute Force
+25,4,2,5,5.0,Brute Force
+8,1,2,5,1.6,Suspicious
+6,3,3,5,1.2,Suspicious
+5,3,3,5,1.0,Suspicious
+4,1,2,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+14,1,3,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+19,1,3,5,3.8,Brute Force
+3,3,3,5,0.6,Suspicious
+7,1,1,5,1.4,Suspicious
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+19,2,2,5,3.8,Brute Force
+18,1,1,5,3.6,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+6,3,1,5,1.2,Suspicious
+14,3,1,5,2.8,Brute Force
+26,3,2,5,5.2,Brute Force
+9,2,1,5,1.8,Suspicious
+13,1,3,5,2.6,Brute Force
+2,1,1,5,0.4,Normal
+9,3,3,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+6,4,3,5,1.2,Suspicious
+21,3,1,5,4.2,Brute Force
+7,2,2,5,1.4,Suspicious
+24,3,3,5,4.8,Brute Force
+2,1,1,5,0.4,Normal
+15,1,1,5,3.0,Brute Force
+2,2,1,5,0.4,Normal
+9,5,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+28,2,1,5,5.6,Brute Force
+19,4,3,5,3.8,Brute Force
+2,1,2,5,0.4,Normal
+24,1,3,5,4.8,Brute Force
+2,2,2,5,0.4,Normal
+8,3,3,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+7,3,3,5,1.4,Suspicious
+8,4,3,5,1.6,Suspicious
+27,3,2,5,5.4,Brute Force
+8,5,2,5,1.6,Suspicious
+11,4,2,5,2.2,Brute Force
+7,4,3,5,1.4,Suspicious
+6,4,2,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+9,3,3,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+16,1,1,5,3.2,Brute Force
+16,1,1,5,3.2,Brute Force
+5,5,2,5,1.0,Suspicious
+21,2,3,5,4.2,Brute Force
+24,3,1,5,4.8,Brute Force
+2,2,2,5,0.4,Normal
+8,1,2,5,1.6,Suspicious
+29,4,3,5,5.8,Brute Force
+9,1,2,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+16,3,2,5,3.2,Brute Force
+5,1,2,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+23,1,1,5,4.6,Brute Force
+28,4,3,5,5.6,Brute Force
+14,4,2,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+21,4,3,5,4.2,Brute Force
+6,3,2,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+27,3,3,5,5.4,Brute Force
+12,3,1,5,2.4,Brute Force
+10,3,3,5,2.0,Brute Force
+7,1,3,5,1.4,Suspicious
+20,1,1,5,4.0,Brute Force
+8,3,3,5,1.6,Suspicious
+4,1,1,5,0.8,Suspicious
+10,1,2,5,2.0,Brute Force
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+4,1,2,5,0.8,Suspicious
+2,2,1,5,0.4,Normal
+6,1,1,5,1.2,Suspicious
+2,2,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+28,4,1,5,5.6,Brute Force
+18,1,3,5,3.6,Brute Force
+7,1,1,5,1.4,Suspicious
+19,4,1,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+21,1,3,5,4.2,Brute Force
+23,1,1,5,4.6,Brute Force
+3,2,2,5,0.6,Suspicious
+7,2,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+3,3,3,5,0.6,Suspicious
+21,3,2,5,4.2,Brute Force
+25,4,1,5,5.0,Brute Force
+25,4,1,5,5.0,Brute Force
+4,2,1,5,0.8,Suspicious
+24,1,3,5,4.8,Brute Force
+2,1,2,5,0.4,Normal
+7,5,1,5,1.4,Suspicious
+2,2,2,5,0.4,Normal
+27,4,2,5,5.4,Brute Force
+9,2,3,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+8,1,1,5,1.6,Suspicious
+28,4,3,5,5.6,Brute Force
+26,1,2,5,5.2,Brute Force
+21,2,1,5,4.2,Brute Force
+2,2,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+2,2,2,5,0.4,Normal
+8,5,2,5,1.6,Suspicious
+8,3,2,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+6,4,3,5,1.2,Suspicious
+10,4,1,5,2.0,Brute Force
+2,2,1,5,0.4,Normal
+25,2,1,5,5.0,Brute Force
+28,4,2,5,5.6,Brute Force
+7,1,2,5,1.4,Suspicious
+16,1,1,5,3.2,Brute Force
+24,1,1,5,4.8,Brute Force
+22,1,2,5,4.4,Brute Force
+5,1,1,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+16,2,3,5,3.2,Brute Force
+25,1,2,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+3,2,1,5,0.6,Suspicious
+2,1,2,5,0.4,Normal
+29,3,2,5,5.8,Brute Force
+29,1,2,5,5.8,Brute Force
+13,3,1,5,2.6,Brute Force
+6,5,3,5,1.2,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+3,1,3,5,0.6,Suspicious
+7,3,2,5,1.4,Suspicious
+6,5,3,5,1.2,Suspicious
+24,1,1,5,4.8,Brute Force
+8,5,3,5,1.6,Suspicious
+22,1,3,5,4.4,Brute Force
+15,3,1,5,3.0,Brute Force
+25,4,1,5,5.0,Brute Force
+5,5,3,5,1.0,Suspicious
+4,1,3,5,0.8,Suspicious
+4,4,3,5,0.8,Suspicious
+5,1,1,5,1.0,Suspicious
+4,2,3,5,0.8,Suspicious
+30,3,3,5,6.0,Brute Force
+7,5,3,5,1.4,Suspicious
+13,2,3,5,2.6,Brute Force
+6,3,3,5,1.2,Suspicious
+7,4,3,5,1.4,Suspicious
+6,5,3,5,1.2,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+22,2,3,5,4.4,Brute Force
+19,1,1,5,3.8,Brute Force
+24,2,3,5,4.8,Brute Force
+12,3,3,5,2.4,Brute Force
+22,4,2,5,4.4,Brute Force
+4,3,3,5,0.8,Suspicious
+25,1,1,5,5.0,Brute Force
+2,1,1,5,0.4,Normal
+28,4,1,5,5.6,Brute Force
+27,3,2,5,5.4,Brute Force
+6,5,2,5,1.2,Suspicious
+16,3,1,5,3.2,Brute Force
+5,5,1,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+25,3,1,5,5.0,Brute Force
+25,4,1,5,5.0,Brute Force
+2,1,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+28,1,1,5,5.6,Brute Force
+11,4,2,5,2.2,Brute Force
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+5,2,1,5,1.0,Suspicious
+16,4,2,5,3.2,Brute Force
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+24,4,1,5,4.8,Brute Force
+2,1,1,5,0.4,Normal
+24,2,3,5,4.8,Brute Force
+20,4,3,5,4.0,Brute Force
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+6,2,1,5,1.2,Suspicious
+13,1,2,5,2.6,Brute Force
+1,1,1,5,0.2,Normal
+30,2,1,5,6.0,Brute Force
+3,1,3,5,0.6,Suspicious
+3,2,2,5,0.6,Suspicious
+2,2,2,5,0.4,Normal
+12,1,2,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+3,1,2,5,0.6,Suspicious
+26,1,1,5,5.2,Brute Force
+23,4,1,5,4.6,Brute Force
+7,5,2,5,1.4,Suspicious
+10,4,2,5,2.0,Brute Force
+8,1,2,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+17,4,3,5,3.4,Brute Force
+1,1,1,5,0.2,Normal
+3,1,1,5,0.6,Suspicious
+19,3,3,5,3.8,Brute Force
+2,1,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+20,2,2,5,4.0,Brute Force
+2,2,1,5,0.4,Normal
+4,4,1,5,0.8,Suspicious
+25,1,1,5,5.0,Brute Force
+15,4,1,5,3.0,Brute Force
+11,2,1,5,2.2,Brute Force
+29,1,2,5,5.8,Brute Force
+19,3,2,5,3.8,Brute Force
+3,2,2,5,0.6,Suspicious
+23,3,2,5,4.6,Brute Force
+7,5,3,5,1.4,Suspicious
+8,3,1,5,1.6,Suspicious
+15,1,3,5,3.0,Brute Force
+27,4,2,5,5.4,Brute Force
+2,2,2,5,0.4,Normal
+15,1,3,5,3.0,Brute Force
+2,2,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+24,3,1,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+7,3,3,5,1.4,Suspicious
+7,5,1,5,1.4,Suspicious
+19,4,2,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+23,2,1,5,4.6,Brute Force
+15,3,1,5,3.0,Brute Force
+6,3,1,5,1.2,Suspicious
+3,3,1,5,0.6,Suspicious
+12,4,3,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+3,1,2,5,0.6,Suspicious
+6,5,3,5,1.2,Suspicious
+2,2,2,5,0.4,Normal
+30,4,1,5,6.0,Brute Force
+8,3,3,5,1.6,Suspicious
+25,4,3,5,5.0,Brute Force
+4,2,3,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,3,1,5,1.6,Suspicious
+12,1,2,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+5,4,3,5,1.0,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+6,1,2,5,1.2,Suspicious
+8,5,1,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+21,3,1,5,4.2,Brute Force
+2,1,2,5,0.4,Normal
+11,3,3,5,2.2,Brute Force
+2,1,1,5,0.4,Normal
+25,4,3,5,5.0,Brute Force
+5,4,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+4,2,3,5,0.8,Suspicious
+29,1,2,5,5.8,Brute Force
+14,2,2,5,2.8,Brute Force
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+7,3,1,5,1.4,Suspicious
+27,1,1,5,5.4,Brute Force
+13,4,3,5,2.6,Brute Force
+21,1,3,5,4.2,Brute Force
+7,3,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+17,2,3,5,3.4,Brute Force
+7,2,2,5,1.4,Suspicious
+19,2,1,5,3.8,Brute Force
+2,2,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+25,4,1,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+20,1,2,5,4.0,Brute Force
+1,1,1,5,0.2,Normal
+8,3,1,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+20,2,3,5,4.0,Brute Force
+7,4,1,5,1.4,Suspicious
+13,2,1,5,2.6,Brute Force
+4,2,2,5,0.8,Suspicious
+2,2,1,5,0.4,Normal
+10,1,3,5,2.0,Brute Force
+6,1,3,5,1.2,Suspicious
+5,3,3,5,1.0,Suspicious
+4,2,3,5,0.8,Suspicious
+21,4,2,5,4.2,Brute Force
+9,3,2,5,1.8,Suspicious
+8,5,1,5,1.6,Suspicious
+29,2,3,5,5.8,Brute Force
+27,4,1,5,5.4,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+8,2,2,5,1.6,Suspicious
+9,1,2,5,1.8,Suspicious
+26,3,2,5,5.2,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+29,1,3,5,5.8,Brute Force
+4,2,3,5,0.8,Suspicious
+7,3,1,5,1.4,Suspicious
+9,1,1,5,1.8,Suspicious
+9,1,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+4,1,3,5,0.8,Suspicious
+12,3,3,5,2.4,Brute Force
+6,2,3,5,1.2,Suspicious
+4,3,1,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+5,3,3,5,1.0,Suspicious
+14,4,3,5,2.8,Brute Force
+2,2,2,5,0.4,Normal
+30,2,3,5,6.0,Brute Force
+30,2,3,5,6.0,Brute Force
+19,4,2,5,3.8,Brute Force
+29,3,2,5,5.8,Brute Force
+15,2,1,5,3.0,Brute Force
+5,3,1,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+9,3,2,5,1.8,Suspicious
+2,2,2,5,0.4,Normal
+3,2,2,5,0.6,Suspicious
+29,1,2,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+6,5,2,5,1.2,Suspicious
+2,2,2,5,0.4,Normal
+21,4,1,5,4.2,Brute Force
+6,5,1,5,1.2,Suspicious
+18,3,3,5,3.6,Brute Force
+1,1,1,5,0.2,Normal
+4,4,2,5,0.8,Suspicious
+24,1,1,5,4.8,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+26,1,2,5,5.2,Brute Force
+12,3,3,5,2.4,Brute Force
+26,4,1,5,5.2,Brute Force
+21,2,2,5,4.2,Brute Force
+28,4,2,5,5.6,Brute Force
+9,5,2,5,1.8,Suspicious
+30,1,3,5,6.0,Brute Force
+5,2,2,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+21,3,1,5,4.2,Brute Force
+27,2,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+4,3,2,5,0.8,Suspicious
+3,3,2,5,0.6,Suspicious
+7,5,3,5,1.4,Suspicious
+22,1,3,5,4.4,Brute Force
+1,1,1,5,0.2,Normal
+3,1,1,5,0.6,Suspicious
+10,4,2,5,2.0,Brute Force
+4,4,3,5,0.8,Suspicious
+23,4,2,5,4.6,Brute Force
+3,3,2,5,0.6,Suspicious
+18,4,1,5,3.6,Brute Force
+2,2,1,5,0.4,Normal
+27,4,2,5,5.4,Brute Force
+9,5,1,5,1.8,Suspicious
+3,1,3,5,0.6,Suspicious
+3,1,2,5,0.6,Suspicious
+4,3,3,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+25,4,1,5,5.0,Brute Force
+3,2,1,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+27,3,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+15,3,1,5,3.0,Brute Force
+1,1,1,5,0.2,Normal
+17,1,1,5,3.4,Brute Force
+9,4,1,5,1.8,Suspicious
+2,1,1,5,0.4,Normal
+9,3,1,5,1.8,Suspicious
+3,3,2,5,0.6,Suspicious
+5,3,3,5,1.0,Suspicious
+7,4,3,5,1.4,Suspicious
+7,4,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+7,4,1,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+23,3,3,5,4.6,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+29,2,3,5,5.8,Brute Force
+2,2,2,5,0.4,Normal
+9,3,2,5,1.8,Suspicious
+24,2,1,5,4.8,Brute Force
+8,2,1,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+29,2,2,5,5.8,Brute Force
+2,1,1,5,0.4,Normal
+3,2,1,5,0.6,Suspicious
+9,3,2,5,1.8,Suspicious
+6,5,2,5,1.2,Suspicious
+4,4,1,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+9,5,2,5,1.8,Suspicious
+4,1,1,5,0.8,Suspicious
+9,1,3,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+30,4,3,5,6.0,Brute Force
+26,4,2,5,5.2,Brute Force
+5,4,1,5,1.0,Suspicious
+8,5,1,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+9,5,2,5,1.8,Suspicious
+9,5,3,5,1.8,Suspicious
+4,3,3,5,0.8,Suspicious
+11,1,1,5,2.2,Brute Force
+4,4,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+30,4,3,5,6.0,Brute Force
+11,4,2,5,2.2,Brute Force
+1,1,1,5,0.2,Normal
+20,4,1,5,4.0,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+3,1,3,5,0.6,Suspicious
+5,4,3,5,1.0,Suspicious
+25,1,2,5,5.0,Brute Force
+5,5,1,5,1.0,Suspicious
+11,4,1,5,2.2,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+16,4,2,5,3.2,Brute Force
+2,1,2,5,0.4,Normal
+13,2,3,5,2.6,Brute Force
+17,1,2,5,3.4,Brute Force
+6,4,1,5,1.2,Suspicious
+15,4,3,5,3.0,Brute Force
+8,4,3,5,1.6,Suspicious
+7,5,1,5,1.4,Suspicious
+2,2,2,5,0.4,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+9,4,2,5,1.8,Suspicious
+2,1,1,5,0.4,Normal
+7,2,2,5,1.4,Suspicious
+17,4,3,5,3.4,Brute Force
+9,4,1,5,1.8,Suspicious
+6,2,1,5,1.2,Suspicious
+29,4,1,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+17,4,2,5,3.4,Brute Force
+2,2,2,5,0.4,Normal
+8,5,2,5,1.6,Suspicious
+15,1,1,5,3.0,Brute Force
+18,3,2,5,3.6,Brute Force
+3,1,1,5,0.6,Suspicious
+2,2,2,5,0.4,Normal
+12,1,3,5,2.4,Brute Force
+2,1,2,5,0.4,Normal
+3,1,3,5,0.6,Suspicious
+8,1,2,5,1.6,Suspicious
+8,2,2,5,1.6,Suspicious
+9,1,1,5,1.8,Suspicious
+27,3,2,5,5.4,Brute Force
+2,2,1,5,0.4,Normal
+3,2,1,5,0.6,Suspicious
+20,4,1,5,4.0,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+19,2,2,5,3.8,Brute Force
+8,4,2,5,1.6,Suspicious
+16,1,1,5,3.2,Brute Force
+1,1,1,5,0.2,Normal
+8,3,1,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+6,5,2,5,1.2,Suspicious
+6,5,2,5,1.2,Suspicious
+21,2,1,5,4.2,Brute Force
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+5,3,2,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+7,1,2,5,1.4,Suspicious
+7,5,1,5,1.4,Suspicious
+16,1,3,5,3.2,Brute Force
+1,1,1,5,0.2,Normal
+17,2,3,5,3.4,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+28,3,1,5,5.6,Brute Force
+19,2,1,5,3.8,Brute Force
+11,2,2,5,2.2,Brute Force
+9,3,3,5,1.8,Suspicious
+16,1,2,5,3.2,Brute Force
+30,2,3,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+5,1,2,5,1.0,Suspicious
+2,1,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+9,5,1,5,1.8,Suspicious
+5,4,3,5,1.0,Suspicious
+17,1,1,5,3.4,Brute Force
+28,4,2,5,5.6,Brute Force
+13,2,2,5,2.6,Brute Force
+2,1,1,5,0.4,Normal
+4,4,3,5,0.8,Suspicious
+25,3,2,5,5.0,Brute Force
+3,3,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+26,4,2,5,5.2,Brute Force
+7,5,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+4,3,2,5,0.8,Suspicious
+9,4,3,5,1.8,Suspicious
+5,5,1,5,1.0,Suspicious
+10,2,2,5,2.0,Brute Force
+21,2,1,5,4.2,Brute Force
+3,2,2,5,0.6,Suspicious
+20,1,2,5,4.0,Brute Force
+2,1,2,5,0.4,Normal
+8,5,1,5,1.6,Suspicious
+24,3,1,5,4.8,Brute Force
+22,3,1,5,4.4,Brute Force
+25,4,3,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+13,4,2,5,2.6,Brute Force
+7,5,2,5,1.4,Suspicious
+26,3,3,5,5.2,Brute Force
+5,5,2,5,1.0,Suspicious
+2,1,2,5,0.4,Normal
+26,1,2,5,5.2,Brute Force
+21,2,3,5,4.2,Brute Force
+12,1,3,5,2.4,Brute Force
+23,4,1,5,4.6,Brute Force
+3,1,3,5,0.6,Suspicious
+2,2,2,5,0.4,Normal
+17,2,3,5,3.4,Brute Force
+24,1,1,5,4.8,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,1,3,5,1.6,Suspicious
+4,3,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+18,4,2,5,3.6,Brute Force
+24,1,1,5,4.8,Brute Force
+2,1,2,5,0.4,Normal
+13,3,1,5,2.6,Brute Force
+30,4,2,5,6.0,Brute Force
+4,2,3,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+28,4,1,5,5.6,Brute Force
+13,4,3,5,2.6,Brute Force
+25,2,2,5,5.0,Brute Force
+8,3,2,5,1.6,Suspicious
+20,4,3,5,4.0,Brute Force
+4,4,3,5,0.8,Suspicious
+19,4,1,5,3.8,Brute Force
+30,2,2,5,6.0,Brute Force
+18,1,1,5,3.6,Brute Force
+3,2,2,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+8,4,2,5,1.6,Suspicious
+3,3,3,5,0.6,Suspicious
+13,2,2,5,2.6,Brute Force
+1,1,1,5,0.2,Normal
+3,3,3,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+5,4,1,5,1.0,Suspicious
+7,2,3,5,1.4,Suspicious
+24,4,1,5,4.8,Brute Force
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+8,5,3,5,1.6,Suspicious
+9,2,2,5,1.8,Suspicious
+23,3,1,5,4.6,Brute Force
+5,5,2,5,1.0,Suspicious
+26,3,1,5,5.2,Brute Force
+1,1,1,5,0.2,Normal
+30,3,2,5,6.0,Brute Force
+15,4,1,5,3.0,Brute Force
+18,4,2,5,3.6,Brute Force
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+10,1,1,5,2.0,Brute Force
+30,2,1,5,6.0,Brute Force
+10,1,1,5,2.0,Brute Force
+15,1,2,5,3.0,Brute Force
+9,1,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+26,1,3,5,5.2,Brute Force
+8,3,3,5,1.6,Suspicious
+25,2,3,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+24,1,1,5,4.8,Brute Force
+2,2,2,5,0.4,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+22,2,3,5,4.4,Brute Force
+11,3,1,5,2.2,Brute Force
+4,2,1,5,0.8,Suspicious
+5,2,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+6,4,2,5,1.2,Suspicious
+20,1,3,5,4.0,Brute Force
+12,2,3,5,2.4,Brute Force
+2,2,2,5,0.4,Normal
+21,2,1,5,4.2,Brute Force
+2,2,2,5,0.4,Normal
+8,3,1,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+9,3,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+5,4,3,5,1.0,Suspicious
+15,2,2,5,3.0,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+27,4,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+9,1,2,5,1.8,Suspicious
+8,3,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+10,1,3,5,2.0,Brute Force
+8,3,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+4,3,3,5,0.8,Suspicious
+18,2,3,5,3.6,Brute Force
+6,5,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+25,3,2,5,5.0,Brute Force
+16,1,3,5,3.2,Brute Force
+19,1,1,5,3.8,Brute Force
+3,2,3,5,0.6,Suspicious
+5,3,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+22,2,3,5,4.4,Brute Force
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+4,2,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+27,1,3,5,5.4,Brute Force
+10,3,1,5,2.0,Brute Force
+21,1,2,5,4.2,Brute Force
+2,1,1,5,0.4,Normal
+7,5,3,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+3,1,3,5,0.6,Suspicious
+2,1,2,5,0.4,Normal
+8,1,2,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+7,2,3,5,1.4,Suspicious
+3,3,2,5,0.6,Suspicious
+5,5,2,5,1.0,Suspicious
+8,1,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+5,5,3,5,1.0,Suspicious
+8,2,2,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+10,2,1,5,2.0,Brute Force
+4,4,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+27,3,2,5,5.4,Brute Force
+6,5,3,5,1.2,Suspicious
+23,4,3,5,4.6,Brute Force
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+29,3,3,5,5.8,Brute Force
+11,3,2,5,2.2,Brute Force
+30,2,1,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+6,3,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+6,3,2,5,1.2,Suspicious
+13,1,1,5,2.6,Brute Force
+4,1,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+9,3,3,5,1.8,Suspicious
+5,2,2,5,1.0,Suspicious
+2,1,1,5,0.4,Normal
+5,1,1,5,1.0,Suspicious
+5,2,3,5,1.0,Suspicious
+7,5,2,5,1.4,Suspicious
+5,4,1,5,1.0,Suspicious
+19,4,2,5,3.8,Brute Force
+23,3,2,5,4.6,Brute Force
+3,2,1,5,0.6,Suspicious
+16,2,3,5,3.2,Brute Force
+2,2,1,5,0.4,Normal
+15,2,1,5,3.0,Brute Force
+2,1,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+6,1,2,5,1.2,Suspicious
+28,2,1,5,5.6,Brute Force
+2,1,1,5,0.4,Normal
+13,2,2,5,2.6,Brute Force
+16,3,1,5,3.2,Brute Force
+21,1,3,5,4.2,Brute Force
+20,4,1,5,4.0,Brute Force
+10,1,2,5,2.0,Brute Force
+2,2,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+2,2,2,5,0.4,Normal
+13,3,2,5,2.6,Brute Force
+4,1,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+4,1,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+6,2,2,5,1.2,Suspicious
+2,2,2,5,0.4,Normal
+7,3,3,5,1.4,Suspicious
+8,2,1,5,1.6,Suspicious
+23,2,3,5,4.6,Brute Force
+2,1,2,5,0.4,Normal
+6,3,2,5,1.2,Suspicious
+12,1,1,5,2.4,Brute Force
+7,2,1,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+20,4,1,5,4.0,Brute Force
+15,3,2,5,3.0,Brute Force
+2,1,1,5,0.4,Normal
+7,3,2,5,1.4,Suspicious
+23,1,3,5,4.6,Brute Force
+22,4,2,5,4.4,Brute Force
+4,4,3,5,0.8,Suspicious
+3,1,2,5,0.6,Suspicious
+30,4,3,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+19,1,2,5,3.8,Brute Force
+23,3,3,5,4.6,Brute Force
+17,1,2,5,3.4,Brute Force
+2,1,1,5,0.4,Normal
+21,4,2,5,4.2,Brute Force
+11,2,1,5,2.2,Brute Force
+2,2,2,5,0.4,Normal
+4,2,1,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+4,4,2,5,0.8,Suspicious
+5,1,3,5,1.0,Suspicious
+25,2,1,5,5.0,Brute Force
+5,3,2,5,1.0,Suspicious
+22,4,3,5,4.4,Brute Force
+18,1,2,5,3.6,Brute Force
+5,2,1,5,1.0,Suspicious
+6,5,1,5,1.2,Suspicious
+28,3,2,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+7,3,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+11,1,2,5,2.2,Brute Force
+1,1,1,5,0.2,Normal
+9,3,3,5,1.8,Suspicious
+7,1,3,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+13,3,1,5,2.6,Brute Force
+29,3,1,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+4,1,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+7,5,1,5,1.4,Suspicious
+8,5,3,5,1.6,Suspicious
+23,3,2,5,4.6,Brute Force
+5,2,1,5,1.0,Suspicious
+4,3,3,5,0.8,Suspicious
+26,2,3,5,5.2,Brute Force
+18,1,2,5,3.6,Brute Force
+27,4,2,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+14,1,3,5,2.8,Brute Force
+19,4,3,5,3.8,Brute Force
+4,2,2,5,0.8,Suspicious
+29,2,3,5,5.8,Brute Force
+3,3,1,5,0.6,Suspicious
+8,2,1,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+5,3,2,5,1.0,Suspicious
+26,1,3,5,5.2,Brute Force
+23,1,3,5,4.6,Brute Force
+15,3,1,5,3.0,Brute Force
+7,5,1,5,1.4,Suspicious
+7,5,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+10,4,1,5,2.0,Brute Force
+5,2,3,5,1.0,Suspicious
+4,1,3,5,0.8,Suspicious
+7,1,3,5,1.4,Suspicious
+28,4,2,5,5.6,Brute Force
+9,5,1,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+8,5,2,5,1.6,Suspicious
+19,4,2,5,3.8,Brute Force
+2,2,2,5,0.4,Normal
+16,4,2,5,3.2,Brute Force
+28,3,3,5,5.6,Brute Force
+26,2,3,5,5.2,Brute Force
+24,2,1,5,4.8,Brute Force
+2,1,1,5,0.4,Normal
+7,2,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+9,4,3,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+3,1,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+5,2,3,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+12,3,2,5,2.4,Brute Force
+2,1,2,5,0.4,Normal
+3,3,3,5,0.6,Suspicious
+26,2,1,5,5.2,Brute Force
+2,2,1,5,0.4,Normal
+11,2,2,5,2.2,Brute Force
+4,4,1,5,0.8,Suspicious
+29,4,1,5,5.8,Brute Force
+2,1,2,5,0.4,Normal
+21,1,1,5,4.2,Brute Force
+1,1,1,5,0.2,Normal
+28,1,2,5,5.6,Brute Force
+9,5,2,5,1.8,Suspicious
+12,3,3,5,2.4,Brute Force
+6,2,2,5,1.2,Suspicious
+9,1,3,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+6,1,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+7,2,1,5,1.4,Suspicious
+5,5,1,5,1.0,Suspicious
+3,1,3,5,0.6,Suspicious
+22,2,1,5,4.4,Brute Force
+8,1,3,5,1.6,Suspicious
+12,2,2,5,2.4,Brute Force
+7,1,3,5,1.4,Suspicious
+9,1,2,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+8,2,2,5,1.6,Suspicious
+24,4,2,5,4.8,Brute Force
+15,3,1,5,3.0,Brute Force
+23,4,3,5,4.6,Brute Force
+19,3,2,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+9,4,3,5,1.8,Suspicious
+8,1,1,5,1.6,Suspicious
+29,2,1,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+8,5,2,5,1.6,Suspicious
+7,4,2,5,1.4,Suspicious
+6,2,1,5,1.2,Suspicious
+4,3,1,5,0.8,Suspicious
+30,1,3,5,6.0,Brute Force
+18,3,1,5,3.6,Brute Force
+23,3,1,5,4.6,Brute Force
+14,4,2,5,2.8,Brute Force
+7,5,3,5,1.4,Suspicious
+2,1,2,5,0.4,Normal
+18,1,1,5,3.6,Brute Force
+14,1,3,5,2.8,Brute Force
+2,2,2,5,0.4,Normal
+2,2,2,5,0.4,Normal
+14,1,1,5,2.8,Brute Force
+29,3,1,5,5.8,Brute Force
+4,1,3,5,0.8,Suspicious
+27,2,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+3,3,1,5,0.6,Suspicious
+5,2,1,5,1.0,Suspicious
+27,4,1,5,5.4,Brute Force
+9,2,2,5,1.8,Suspicious
+6,5,2,5,1.2,Suspicious
+27,2,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+6,1,1,5,1.2,Suspicious
+2,1,2,5,0.4,Normal
+8,4,1,5,1.6,Suspicious
+8,1,3,5,1.6,Suspicious
+20,3,1,5,4.0,Brute Force
+6,2,1,5,1.2,Suspicious
+19,3,1,5,3.8,Brute Force
+8,2,2,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+4,3,2,5,0.8,Suspicious
+26,1,1,5,5.2,Brute Force
+20,2,3,5,4.0,Brute Force
+2,1,2,5,0.4,Normal
+11,1,2,5,2.2,Brute Force
+11,2,2,5,2.2,Brute Force
+13,1,3,5,2.6,Brute Force
+12,2,1,5,2.4,Brute Force
+15,2,3,5,3.0,Brute Force
+20,1,3,5,4.0,Brute Force
+9,5,3,5,1.8,Suspicious
+11,2,3,5,2.2,Brute Force
+6,3,2,5,1.2,Suspicious
+2,2,2,5,0.4,Normal
+8,1,2,5,1.6,Suspicious
+14,3,3,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+16,3,2,5,3.2,Brute Force
+7,3,2,5,1.4,Suspicious
+14,4,2,5,2.8,Brute Force
+25,1,3,5,5.0,Brute Force
+29,2,3,5,5.8,Brute Force
+16,2,2,5,3.2,Brute Force
+3,3,2,5,0.6,Suspicious
+20,2,1,5,4.0,Brute Force
+26,2,1,5,5.2,Brute Force
+27,1,1,5,5.4,Brute Force
+13,3,1,5,2.6,Brute Force
+19,2,3,5,3.8,Brute Force
+26,2,2,5,5.2,Brute Force
+1,1,1,5,0.2,Normal
+28,3,1,5,5.6,Brute Force
+2,2,1,5,0.4,Normal
+11,3,3,5,2.2,Brute Force
+2,1,2,5,0.4,Normal
+12,2,1,5,2.4,Brute Force
+19,4,1,5,3.8,Brute Force
+2,2,2,5,0.4,Normal
+19,3,3,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+24,3,3,5,4.8,Brute Force
+11,1,2,5,2.2,Brute Force
+11,2,2,5,2.2,Brute Force
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+10,4,3,5,2.0,Brute Force
+17,3,2,5,3.4,Brute Force
+7,4,2,5,1.4,Suspicious
+30,1,2,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+21,2,1,5,4.2,Brute Force
+11,2,2,5,2.2,Brute Force
+13,1,3,5,2.6,Brute Force
+28,2,2,5,5.6,Brute Force
+5,5,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+14,1,1,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+7,5,2,5,1.4,Suspicious
+8,2,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+27,4,3,5,5.4,Brute Force
+8,5,1,5,1.6,Suspicious
+19,3,1,5,3.8,Brute Force
+7,2,2,5,1.4,Suspicious
+6,4,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+17,3,1,5,3.4,Brute Force
+2,1,1,5,0.4,Normal
+4,2,1,5,0.8,Suspicious
+3,1,1,5,0.6,Suspicious
+2,2,1,5,0.4,Normal
+13,3,1,5,2.6,Brute Force
+3,1,3,5,0.6,Suspicious
+9,1,1,5,1.8,Suspicious
+10,2,1,5,2.0,Brute Force
+2,2,1,5,0.4,Normal
+28,1,3,5,5.6,Brute Force
+2,2,1,5,0.4,Normal
+6,2,1,5,1.2,Suspicious
+29,4,1,5,5.8,Brute Force
+2,1,1,5,0.4,Normal
+3,3,1,5,0.6,Suspicious
+2,2,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+6,1,2,5,1.2,Suspicious
+7,5,2,5,1.4,Suspicious
+27,4,3,5,5.4,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+13,3,1,5,2.6,Brute Force
+2,2,2,5,0.4,Normal
+9,1,2,5,1.8,Suspicious
+6,3,3,5,1.2,Suspicious
+25,1,1,5,5.0,Brute Force
+9,3,3,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+3,3,2,5,0.6,Suspicious
+22,1,2,5,4.4,Brute Force
+6,3,3,5,1.2,Suspicious
+3,2,1,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+11,1,2,5,2.2,Brute Force
+28,3,3,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+6,3,1,5,1.2,Suspicious
+2,1,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+29,2,3,5,5.8,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+23,2,2,5,4.6,Brute Force
+9,4,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+27,1,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+25,2,2,5,5.0,Brute Force
+6,5,1,5,1.2,Suspicious
+4,1,1,5,0.8,Suspicious
+19,4,3,5,3.8,Brute Force
+20,4,1,5,4.0,Brute Force
+6,4,1,5,1.2,Suspicious
+8,2,3,5,1.6,Suspicious
+3,2,2,5,0.6,Suspicious
+2,2,1,5,0.4,Normal
+25,1,1,5,5.0,Brute Force
+13,1,1,5,2.6,Brute Force
+2,1,1,5,0.4,Normal
+4,2,3,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+24,2,2,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+15,1,2,5,3.0,Brute Force
+2,1,2,5,0.4,Normal
+30,1,1,5,6.0,Brute Force
+6,2,1,5,1.2,Suspicious
+9,3,2,5,1.8,Suspicious
+6,2,2,5,1.2,Suspicious
+7,2,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+24,3,2,5,4.8,Brute Force
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+5,5,2,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+6,5,3,5,1.2,Suspicious
+20,4,2,5,4.0,Brute Force
+9,1,3,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+30,1,1,5,6.0,Brute Force
+2,2,2,5,0.4,Normal
+25,3,1,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+8,2,3,5,1.6,Suspicious
+5,2,3,5,1.0,Suspicious
+9,3,1,5,1.8,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+28,4,3,5,5.6,Brute Force
+3,2,2,5,0.6,Suspicious
+14,4,3,5,2.8,Brute Force
+22,4,1,5,4.4,Brute Force
+2,1,1,5,0.4,Normal
+3,3,1,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+13,4,2,5,2.6,Brute Force
+8,3,1,5,1.6,Suspicious
+26,4,3,5,5.2,Brute Force
+9,5,3,5,1.8,Suspicious
+12,3,3,5,2.4,Brute Force
+2,2,2,5,0.4,Normal
+23,1,3,5,4.6,Brute Force
+2,1,2,5,0.4,Normal
+3,1,2,5,0.6,Suspicious
+2,2,2,5,0.4,Normal
+19,1,2,5,3.8,Brute Force
+12,3,3,5,2.4,Brute Force
+2,1,2,5,0.4,Normal
+4,4,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,4,3,5,1.4,Suspicious
+10,1,1,5,2.0,Brute Force
+2,1,1,5,0.4,Normal
+19,2,2,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+17,4,1,5,3.4,Brute Force
+29,3,2,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+9,5,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+24,1,2,5,4.8,Brute Force
+4,3,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+12,2,2,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+27,1,1,5,5.4,Brute Force
+4,4,2,5,0.8,Suspicious
+27,3,1,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+14,1,2,5,2.8,Brute Force
+7,3,3,5,1.4,Suspicious
+9,5,1,5,1.8,Suspicious
+9,3,3,5,1.8,Suspicious
+2,1,1,5,0.4,Normal
+12,4,1,5,2.4,Brute Force
+28,4,2,5,5.6,Brute Force
+15,4,2,5,3.0,Brute Force
+20,3,1,5,4.0,Brute Force
+3,3,3,5,0.6,Suspicious
+5,5,1,5,1.0,Suspicious
+3,3,1,5,0.6,Suspicious
+8,1,1,5,1.6,Suspicious
+20,3,3,5,4.0,Brute Force
+28,2,3,5,5.6,Brute Force
+2,2,2,5,0.4,Normal
+23,4,2,5,4.6,Brute Force
+6,4,2,5,1.2,Suspicious
+24,2,3,5,4.8,Brute Force
+2,1,1,5,0.4,Normal
+12,2,3,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+9,5,2,5,1.8,Suspicious
+18,2,2,5,3.6,Brute Force
+2,2,1,5,0.4,Normal
+4,3,3,5,0.8,Suspicious
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+25,2,3,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+14,4,1,5,2.8,Brute Force
+5,5,3,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+3,2,1,5,0.6,Suspicious
+5,4,2,5,1.0,Suspicious
+6,2,1,5,1.2,Suspicious
+9,1,2,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+21,1,3,5,4.2,Brute Force
+8,2,1,5,1.6,Suspicious
+3,3,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+8,1,3,5,1.6,Suspicious
+15,3,1,5,3.0,Brute Force
+12,3,3,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+20,2,2,5,4.0,Brute Force
+2,1,1,5,0.4,Normal
+27,2,3,5,5.4,Brute Force
+2,1,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+17,2,3,5,3.4,Brute Force
+5,1,3,5,1.0,Suspicious
+14,3,1,5,2.8,Brute Force
+21,1,3,5,4.2,Brute Force
+23,3,2,5,4.6,Brute Force
+2,2,1,5,0.4,Normal
+20,3,1,5,4.0,Brute Force
+2,1,2,5,0.4,Normal
+8,3,1,5,1.6,Suspicious
+27,1,2,5,5.4,Brute Force
+5,2,3,5,1.0,Suspicious
+11,3,3,5,2.2,Brute Force
+1,1,1,5,0.2,Normal
+4,4,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+17,1,3,5,3.4,Brute Force
+23,2,1,5,4.6,Brute Force
+22,3,1,5,4.4,Brute Force
+2,1,1,5,0.4,Normal
+21,4,2,5,4.2,Brute Force
+1,1,1,5,0.2,Normal
+4,3,2,5,0.8,Suspicious
+5,3,3,5,1.0,Suspicious
+18,2,1,5,3.6,Brute Force
+24,3,1,5,4.8,Brute Force
+30,3,2,5,6.0,Brute Force
+21,2,2,5,4.2,Brute Force
+14,4,1,5,2.8,Brute Force
+4,2,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+14,4,1,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+12,1,3,5,2.4,Brute Force
+30,4,3,5,6.0,Brute Force
+6,2,3,5,1.2,Suspicious
+2,2,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+20,3,1,5,4.0,Brute Force
+8,2,2,5,1.6,Suspicious
+6,5,3,5,1.2,Suspicious
+19,4,2,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+29,1,1,5,5.8,Brute Force
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+16,2,2,5,3.2,Brute Force
+7,3,2,5,1.4,Suspicious
+3,3,3,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+8,5,1,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+19,4,3,5,3.8,Brute Force
+3,2,3,5,0.6,Suspicious
+14,4,3,5,2.8,Brute Force
+6,1,2,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+6,2,1,5,1.2,Suspicious
+13,3,3,5,2.6,Brute Force
+25,4,2,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+6,2,2,5,1.2,Suspicious
+5,2,1,5,1.0,Suspicious
+7,5,1,5,1.4,Suspicious
+2,2,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+6,1,1,5,1.2,Suspicious
+10,3,2,5,2.0,Brute Force
+23,4,2,5,4.6,Brute Force
+26,4,2,5,5.2,Brute Force
+4,3,2,5,0.8,Suspicious
+9,1,1,5,1.8,Suspicious
+7,4,3,5,1.4,Suspicious
+9,2,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+9,2,1,5,1.8,Suspicious
+5,3,2,5,1.0,Suspicious
+6,5,1,5,1.2,Suspicious
+5,5,3,5,1.0,Suspicious
+17,3,2,5,3.4,Brute Force
+6,5,3,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+3,2,1,5,0.6,Suspicious
+28,4,3,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+10,2,1,5,2.0,Brute Force
+1,1,1,5,0.2,Normal
+20,3,3,5,4.0,Brute Force
+8,3,1,5,1.6,Suspicious
+3,1,2,5,0.6,Suspicious
+3,2,1,5,0.6,Suspicious
+19,1,1,5,3.8,Brute Force
+16,3,3,5,3.2,Brute Force
+9,1,1,5,1.8,Suspicious
+25,3,3,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+18,3,2,5,3.6,Brute Force
+5,1,1,5,1.0,Suspicious
+16,2,2,5,3.2,Brute Force
+10,4,1,5,2.0,Brute Force
+2,1,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+9,4,2,5,1.8,Suspicious
+8,3,2,5,1.6,Suspicious
+3,3,3,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+3,1,3,5,0.6,Suspicious
+25,2,3,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+7,3,2,5,1.4,Suspicious
+28,4,1,5,5.6,Brute Force
+2,1,2,5,0.4,Normal
+25,3,1,5,5.0,Brute Force
+3,2,3,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+27,3,2,5,5.4,Brute Force
+5,2,2,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+26,1,2,5,5.2,Brute Force
+14,3,2,5,2.8,Brute Force
+23,4,1,5,4.6,Brute Force
+2,2,1,5,0.4,Normal
+28,1,3,5,5.6,Brute Force
+26,3,2,5,5.2,Brute Force
+8,1,3,5,1.6,Suspicious
+9,1,3,5,1.8,Suspicious
+24,4,1,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+6,2,1,5,1.2,Suspicious
+7,5,1,5,1.4,Suspicious
+5,3,2,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+10,3,2,5,2.0,Brute Force
+2,1,2,5,0.4,Normal
+3,1,3,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+12,2,2,5,2.4,Brute Force
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+30,2,3,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+6,2,1,5,1.2,Suspicious
+2,1,1,5,0.4,Normal
+9,1,3,5,1.8,Suspicious
+4,3,3,5,0.8,Suspicious
+30,4,3,5,6.0,Brute Force
+7,4,2,5,1.4,Suspicious
+3,3,3,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+30,2,1,5,6.0,Brute Force
+5,5,3,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+22,2,3,5,4.4,Brute Force
+29,1,3,5,5.8,Brute Force
+4,1,2,5,0.8,Suspicious
+26,4,1,5,5.2,Brute Force
+20,4,1,5,4.0,Brute Force
+9,5,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+28,3,2,5,5.6,Brute Force
+7,4,1,5,1.4,Suspicious
+8,3,2,5,1.6,Suspicious
+15,3,2,5,3.0,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+8,4,2,5,1.6,Suspicious
+2,2,1,5,0.4,Normal
+28,1,1,5,5.6,Brute Force
+28,2,3,5,5.6,Brute Force
+6,5,3,5,1.2,Suspicious
+6,5,3,5,1.2,Suspicious
+7,5,2,5,1.4,Suspicious
+6,3,2,5,1.2,Suspicious
+8,3,2,5,1.6,Suspicious
+9,5,1,5,1.8,Suspicious
+28,1,2,5,5.6,Brute Force
+5,2,2,5,1.0,Suspicious
+12,1,3,5,2.4,Brute Force
+23,1,2,5,4.6,Brute Force
+1,1,1,5,0.2,Normal
+11,1,3,5,2.2,Brute Force
+2,1,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+3,1,1,5,0.6,Suspicious
+6,4,1,5,1.2,Suspicious
+2,2,2,5,0.4,Normal
+3,1,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+8,1,2,5,1.6,Suspicious
+8,1,2,5,1.6,Suspicious
+6,4,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+6,1,3,5,1.2,Suspicious
+21,2,3,5,4.2,Brute Force
+5,5,3,5,1.0,Suspicious
+22,2,1,5,4.4,Brute Force
+15,3,3,5,3.0,Brute Force
+9,1,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+9,1,1,5,1.8,Suspicious
+3,3,3,5,0.6,Suspicious
+4,2,1,5,0.8,Suspicious
+25,1,1,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+7,2,3,5,1.4,Suspicious
+28,1,2,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+3,3,2,5,0.6,Suspicious
+7,2,1,5,1.4,Suspicious
+12,2,2,5,2.4,Brute Force
+30,2,1,5,6.0,Brute Force
+21,4,1,5,4.2,Brute Force
+2,2,1,5,0.4,Normal
+17,1,3,5,3.4,Brute Force
+2,2,1,5,0.4,Normal
+21,1,2,5,4.2,Brute Force
+19,4,2,5,3.8,Brute Force
+2,2,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+9,2,3,5,1.8,Suspicious
+7,2,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+27,2,1,5,5.4,Brute Force
+14,3,3,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+4,3,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+11,3,2,5,2.2,Brute Force
+1,1,1,5,0.2,Normal
+6,5,2,5,1.2,Suspicious
+2,1,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+23,4,2,5,4.6,Brute Force
+27,4,2,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+7,4,2,5,1.4,Suspicious
+6,5,2,5,1.2,Suspicious
+5,4,2,5,1.0,Suspicious
+9,5,3,5,1.8,Suspicious
+28,4,3,5,5.6,Brute Force
+27,2,1,5,5.4,Brute Force
+2,1,2,5,0.4,Normal
+8,1,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+9,3,1,5,1.8,Suspicious
+10,4,3,5,2.0,Brute Force
+7,1,1,5,1.4,Suspicious
+2,2,1,5,0.4,Normal
+5,4,1,5,1.0,Suspicious
+8,2,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+14,2,1,5,2.8,Brute Force
+9,1,1,5,1.8,Suspicious
+2,2,2,5,0.4,Normal
+6,5,3,5,1.2,Suspicious
+27,2,3,5,5.4,Brute Force
+4,2,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+24,2,1,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+7,4,3,5,1.4,Suspicious
+4,2,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,3,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+20,4,3,5,4.0,Brute Force
+7,2,3,5,1.4,Suspicious
+7,1,3,5,1.4,Suspicious
+30,1,3,5,6.0,Brute Force
+16,4,1,5,3.2,Brute Force
+11,3,2,5,2.2,Brute Force
+3,2,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+4,3,2,5,0.8,Suspicious
+4,4,2,5,0.8,Suspicious
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+9,1,1,5,1.8,Suspicious
+4,4,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+18,1,2,5,3.6,Brute Force
+1,1,1,5,0.2,Normal
+4,1,2,5,0.8,Suspicious
+6,3,1,5,1.2,Suspicious
+2,2,2,5,0.4,Normal
+9,3,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+18,4,1,5,3.6,Brute Force
+5,5,3,5,1.0,Suspicious
+13,2,3,5,2.6,Brute Force
+1,1,1,5,0.2,Normal
+12,4,1,5,2.4,Brute Force
+25,3,3,5,5.0,Brute Force
+2,1,1,5,0.4,Normal
+15,4,3,5,3.0,Brute Force
+8,2,3,5,1.6,Suspicious
+30,1,2,5,6.0,Brute Force
+20,2,1,5,4.0,Brute Force
+17,2,1,5,3.4,Brute Force
+4,3,3,5,0.8,Suspicious
+7,1,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+20,4,2,5,4.0,Brute Force
+4,3,2,5,0.8,Suspicious
+4,1,3,5,0.8,Suspicious
+9,4,2,5,1.8,Suspicious
+8,2,1,5,1.6,Suspicious
+13,4,3,5,2.6,Brute Force
+2,2,1,5,0.4,Normal
+10,4,3,5,2.0,Brute Force
+1,1,1,5,0.2,Normal
+22,3,1,5,4.4,Brute Force
+5,3,3,5,1.0,Suspicious
+27,2,3,5,5.4,Brute Force
+12,4,3,5,2.4,Brute Force
+8,3,3,5,1.6,Suspicious
+3,1,1,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+17,4,2,5,3.4,Brute Force
+3,2,3,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+30,3,2,5,6.0,Brute Force
+20,2,2,5,4.0,Brute Force
+23,4,3,5,4.6,Brute Force
+6,4,1,5,1.2,Suspicious
+16,1,1,5,3.2,Brute Force
+2,1,2,5,0.4,Normal
+5,2,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+6,4,1,5,1.2,Suspicious
+24,2,3,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+15,2,1,5,3.0,Brute Force
+25,2,1,5,5.0,Brute Force
+20,4,3,5,4.0,Brute Force
+6,2,3,5,1.2,Suspicious
+2,1,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+3,2,2,5,0.6,Suspicious
+18,2,1,5,3.6,Brute Force
+29,4,3,5,5.8,Brute Force
+17,1,2,5,3.4,Brute Force
+15,4,1,5,3.0,Brute Force
+16,3,2,5,3.2,Brute Force
+23,2,1,5,4.6,Brute Force
+4,3,1,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+22,3,2,5,4.4,Brute Force
+5,4,2,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+4,2,3,5,0.8,Suspicious
+24,3,3,5,4.8,Brute Force
+8,4,3,5,1.6,Suspicious
+16,1,2,5,3.2,Brute Force
+6,5,1,5,1.2,Suspicious
+9,5,1,5,1.8,Suspicious
+8,4,2,5,1.6,Suspicious
+24,1,2,5,4.8,Brute Force
+28,2,1,5,5.6,Brute Force
+6,2,3,5,1.2,Suspicious
+6,5,2,5,1.2,Suspicious
+6,2,3,5,1.2,Suspicious
+18,2,3,5,3.6,Brute Force
+5,5,2,5,1.0,Suspicious
+13,4,2,5,2.6,Brute Force
+7,3,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+3,3,2,5,0.6,Suspicious
+9,5,3,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+10,4,3,5,2.0,Brute Force
+6,3,2,5,1.2,Suspicious
+13,4,1,5,2.6,Brute Force
+14,2,3,5,2.8,Brute Force
+5,4,3,5,1.0,Suspicious
+5,2,3,5,1.0,Suspicious
+22,3,1,5,4.4,Brute Force
+2,2,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+3,2,2,5,0.6,Suspicious
+29,4,1,5,5.8,Brute Force
+9,2,1,5,1.8,Suspicious
+4,2,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+23,3,3,5,4.6,Brute Force
+3,3,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+24,3,1,5,4.8,Brute Force
+10,3,2,5,2.0,Brute Force
+1,1,1,5,0.2,Normal
+19,3,3,5,3.8,Brute Force
+2,2,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+5,3,3,5,1.0,Suspicious
+4,4,1,5,0.8,Suspicious
+9,5,1,5,1.8,Suspicious
+3,1,3,5,0.6,Suspicious
+13,2,1,5,2.6,Brute Force
+1,1,1,5,0.2,Normal
+6,5,1,5,1.2,Suspicious
+2,1,2,5,0.4,Normal
+14,2,2,5,2.8,Brute Force
+26,3,1,5,5.2,Brute Force
+25,1,3,5,5.0,Brute Force
+11,2,2,5,2.2,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+22,4,1,5,4.4,Brute Force
+26,2,2,5,5.2,Brute Force
+20,3,2,5,4.0,Brute Force
+18,2,2,5,3.6,Brute Force
+7,3,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+21,2,2,5,4.2,Brute Force
+13,4,2,5,2.6,Brute Force
+30,1,1,5,6.0,Brute Force
+9,4,1,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+30,1,3,5,6.0,Brute Force
+5,5,1,5,1.0,Suspicious
+22,2,3,5,4.4,Brute Force
+1,1,1,5,0.2,Normal
+14,2,1,5,2.8,Brute Force
+8,5,2,5,1.6,Suspicious
+17,3,2,5,3.4,Brute Force
+19,3,3,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+26,4,2,5,5.2,Brute Force
+2,2,2,5,0.4,Normal
+26,1,3,5,5.2,Brute Force
+9,2,3,5,1.8,Suspicious
+26,3,1,5,5.2,Brute Force
+17,2,1,5,3.4,Brute Force
+1,1,1,5,0.2,Normal
+8,1,1,5,1.6,Suspicious
+7,5,1,5,1.4,Suspicious
+25,1,1,5,5.0,Brute Force
+28,1,3,5,5.6,Brute Force
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+9,4,1,5,1.8,Suspicious
+13,3,1,5,2.6,Brute Force
+8,2,1,5,1.6,Suspicious
+7,5,2,5,1.4,Suspicious
+20,3,3,5,4.0,Brute Force
+24,2,1,5,4.8,Brute Force
+8,3,2,5,1.6,Suspicious
+10,1,1,5,2.0,Brute Force
+7,3,1,5,1.4,Suspicious
+3,3,3,5,0.6,Suspicious
+5,2,3,5,1.0,Suspicious
+3,2,1,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,5,3,5,1.6,Suspicious
+5,3,3,5,1.0,Suspicious
+5,4,2,5,1.0,Suspicious
+11,4,2,5,2.2,Brute Force
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+21,3,3,5,4.2,Brute Force
+13,2,2,5,2.6,Brute Force
+2,2,1,5,0.4,Normal
+5,5,3,5,1.0,Suspicious
+4,1,1,5,0.8,Suspicious
+16,3,2,5,3.2,Brute Force
+1,1,1,5,0.2,Normal
+3,1,2,5,0.6,Suspicious
+5,2,3,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+13,3,3,5,2.6,Brute Force
+26,4,2,5,5.2,Brute Force
+3,3,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+10,2,3,5,2.0,Brute Force
+27,4,3,5,5.4,Brute Force
+5,5,2,5,1.0,Suspicious
+26,4,3,5,5.2,Brute Force
+1,1,1,5,0.2,Normal
+4,1,1,5,0.8,Suspicious
+2,1,2,5,0.4,Normal
+8,5,2,5,1.6,Suspicious
+8,4,1,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+5,3,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+18,3,2,5,3.6,Brute Force
+17,2,1,5,3.4,Brute Force
+4,3,2,5,0.8,Suspicious
+6,4,3,5,1.2,Suspicious
+3,3,3,5,0.6,Suspicious
+23,2,3,5,4.6,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,2,3,5,1.4,Suspicious
+24,4,1,5,4.8,Brute Force
+5,3,1,5,1.0,Suspicious
+8,5,2,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+4,1,3,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,4,2,5,1.4,Suspicious
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+3,3,2,5,0.6,Suspicious
+29,1,1,5,5.8,Brute Force
+4,4,1,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,3,1,5,1.4,Suspicious
+9,2,3,5,1.8,Suspicious
+12,2,2,5,2.4,Brute Force
+20,2,1,5,4.0,Brute Force
+14,3,1,5,2.8,Brute Force
+2,1,1,5,0.4,Normal
+5,1,2,5,1.0,Suspicious
+2,1,2,5,0.4,Normal
+14,2,2,5,2.8,Brute Force
+16,4,3,5,3.2,Brute Force
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+13,4,1,5,2.6,Brute Force
+7,1,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+9,1,1,5,1.8,Suspicious
+7,3,2,5,1.4,Suspicious
+7,4,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+4,2,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+13,2,2,5,2.6,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+12,4,3,5,2.4,Brute Force
+2,2,2,5,0.4,Normal
+8,1,1,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+9,3,2,5,1.8,Suspicious
+9,2,1,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+11,1,2,5,2.2,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+11,1,3,5,2.2,Brute Force
+23,4,1,5,4.6,Brute Force
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+5,3,2,5,1.0,Suspicious
+19,3,2,5,3.8,Brute Force
+21,1,1,5,4.2,Brute Force
+3,1,1,5,0.6,Suspicious
+14,1,1,5,2.8,Brute Force
+4,4,1,5,0.8,Suspicious
+10,1,3,5,2.0,Brute Force
+3,3,2,5,0.6,Suspicious
+8,2,3,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+4,3,2,5,0.8,Suspicious
+6,1,2,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+29,2,2,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+6,1,2,5,1.2,Suspicious
+13,3,1,5,2.6,Brute Force
+21,3,2,5,4.2,Brute Force
+6,3,2,5,1.2,Suspicious
+25,1,1,5,5.0,Brute Force
+4,3,3,5,0.8,Suspicious
+23,4,2,5,4.6,Brute Force
+11,1,2,5,2.2,Brute Force
+5,1,2,5,1.0,Suspicious
+4,3,3,5,0.8,Suspicious
+25,2,3,5,5.0,Brute Force
+2,2,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+8,5,2,5,1.6,Suspicious
+6,2,3,5,1.2,Suspicious
+2,1,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+10,3,1,5,2.0,Brute Force
+7,5,1,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+8,2,2,5,1.6,Suspicious
+9,1,1,5,1.8,Suspicious
+6,2,3,5,1.2,Suspicious
+23,1,1,5,4.6,Brute Force
+3,2,3,5,0.6,Suspicious
+9,3,1,5,1.8,Suspicious
+6,5,3,5,1.2,Suspicious
+7,5,1,5,1.4,Suspicious
+15,1,2,5,3.0,Brute Force
+25,4,2,5,5.0,Brute Force
+4,2,1,5,0.8,Suspicious
+7,5,1,5,1.4,Suspicious
+4,3,3,5,0.8,Suspicious
+15,2,3,5,3.0,Brute Force
+5,2,2,5,1.0,Suspicious
+11,4,3,5,2.2,Brute Force
+30,3,1,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+17,3,2,5,3.4,Brute Force
+2,1,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+9,1,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+7,3,1,5,1.4,Suspicious
+9,5,1,5,1.8,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,3,2,5,1.4,Suspicious
+2,1,2,5,0.4,Normal
+6,1,2,5,1.2,Suspicious
+2,2,1,5,0.4,Normal
+29,2,3,5,5.8,Brute Force
+10,2,1,5,2.0,Brute Force
+5,3,2,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+15,2,1,5,3.0,Brute Force
+4,3,1,5,0.8,Suspicious
+18,3,3,5,3.6,Brute Force
+6,3,3,5,1.2,Suspicious
+21,1,1,5,4.2,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+3,2,3,5,0.6,Suspicious
+2,2,1,5,0.4,Normal
+28,3,3,5,5.6,Brute Force
+2,2,2,5,0.4,Normal
+5,3,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+19,2,1,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+23,3,1,5,4.6,Brute Force
+28,2,2,5,5.6,Brute Force
+27,1,3,5,5.4,Brute Force
+9,3,2,5,1.8,Suspicious
+18,4,2,5,3.6,Brute Force
+8,5,2,5,1.6,Suspicious
+18,4,2,5,3.6,Brute Force
+6,2,2,5,1.2,Suspicious
+29,4,1,5,5.8,Brute Force
+2,2,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+10,4,3,5,2.0,Brute Force
+10,4,1,5,2.0,Brute Force
+2,2,2,5,0.4,Normal
+18,3,1,5,3.6,Brute Force
+7,1,1,5,1.4,Suspicious
+23,1,1,5,4.6,Brute Force
+5,2,2,5,1.0,Suspicious
+26,3,3,5,5.2,Brute Force
+8,5,1,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+4,3,2,5,0.8,Suspicious
+8,4,1,5,1.6,Suspicious
+3,3,1,5,0.6,Suspicious
+22,3,1,5,4.4,Brute Force
+15,1,1,5,3.0,Brute Force
+3,3,1,5,0.6,Suspicious
+30,3,3,5,6.0,Brute Force
+9,1,3,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+7,4,3,5,1.4,Suspicious
+2,1,2,5,0.4,Normal
+15,2,3,5,3.0,Brute Force
+2,2,1,5,0.4,Normal
+29,4,2,5,5.8,Brute Force
+7,1,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+3,2,1,5,0.6,Suspicious
+4,2,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+4,2,2,5,0.8,Suspicious
+8,4,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+7,1,3,5,1.4,Suspicious
+16,2,2,5,3.2,Brute Force
+8,5,3,5,1.6,Suspicious
+26,4,2,5,5.2,Brute Force
+4,1,1,5,0.8,Suspicious
+13,2,2,5,2.6,Brute Force
+6,3,3,5,1.2,Suspicious
+2,2,1,5,0.4,Normal
+4,1,1,5,0.8,Suspicious
+29,3,1,5,5.8,Brute Force
+23,4,3,5,4.6,Brute Force
+4,2,3,5,0.8,Suspicious
+5,3,3,5,1.0,Suspicious
+9,4,1,5,1.8,Suspicious
+2,1,2,5,0.4,Normal
+2,2,1,5,0.4,Normal
+29,3,3,5,5.8,Brute Force
+9,2,2,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+3,1,1,5,0.6,Suspicious
+2,1,2,5,0.4,Normal
+6,2,3,5,1.2,Suspicious
+29,4,1,5,5.8,Brute Force
+7,4,2,5,1.4,Suspicious
+8,1,1,5,1.6,Suspicious
+8,5,3,5,1.6,Suspicious
+9,4,3,5,1.8,Suspicious
+7,2,1,5,1.4,Suspicious
+21,1,1,5,4.2,Brute Force
+27,2,3,5,5.4,Brute Force
+20,3,2,5,4.0,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+27,4,2,5,5.4,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+3,2,2,5,0.6,Suspicious
+17,2,1,5,3.4,Brute Force
+8,1,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+6,5,3,5,1.2,Suspicious
+21,4,3,5,4.2,Brute Force
+4,2,2,5,0.8,Suspicious
+4,1,1,5,0.8,Suspicious
+7,3,1,5,1.4,Suspicious
+7,5,3,5,1.4,Suspicious
+9,1,3,5,1.8,Suspicious
+7,3,1,5,1.4,Suspicious
+7,5,3,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+22,4,2,5,4.4,Brute Force
+2,2,1,5,0.4,Normal
+16,2,1,5,3.2,Brute Force
+6,2,2,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+8,1,2,5,1.6,Suspicious
+18,4,2,5,3.6,Brute Force
+2,2,1,5,0.4,Normal
+16,3,1,5,3.2,Brute Force
+2,1,1,5,0.4,Normal
+5,2,1,5,1.0,Suspicious
+27,1,2,5,5.4,Brute Force
+9,4,1,5,1.8,Suspicious
+3,3,2,5,0.6,Suspicious
+24,2,1,5,4.8,Brute Force
+18,3,1,5,3.6,Brute Force
+9,1,2,5,1.8,Suspicious
+9,4,3,5,1.8,Suspicious
+4,4,2,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+5,4,3,5,1.0,Suspicious
+9,5,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+8,2,3,5,1.6,Suspicious
+16,1,1,5,3.2,Brute Force
+4,2,3,5,0.8,Suspicious
+6,1,2,5,1.2,Suspicious
+9,1,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+3,1,1,5,0.6,Suspicious
+6,1,2,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+9,2,1,5,1.8,Suspicious
+4,4,2,5,0.8,Suspicious
+15,4,3,5,3.0,Brute Force
+18,1,1,5,3.6,Brute Force
+28,4,1,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+21,3,2,5,4.2,Brute Force
+11,1,3,5,2.2,Brute Force
+13,1,1,5,2.6,Brute Force
+14,2,1,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+22,4,3,5,4.4,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+2,1,1,5,0.4,Normal
+17,4,2,5,3.4,Brute Force
+12,4,3,5,2.4,Brute Force
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+7,2,2,5,1.4,Suspicious
+25,3,1,5,5.0,Brute Force
+3,1,1,5,0.6,Suspicious
+14,4,2,5,2.8,Brute Force
+4,2,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+4,2,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+26,4,3,5,5.2,Brute Force
+13,1,3,5,2.6,Brute Force
+27,2,2,5,5.4,Brute Force
+5,2,1,5,1.0,Suspicious
+8,2,1,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+6,1,3,5,1.2,Suspicious
+6,3,1,5,1.2,Suspicious
+15,1,2,5,3.0,Brute Force
+2,2,2,5,0.4,Normal
+8,3,1,5,1.6,Suspicious
+3,1,1,5,0.6,Suspicious
+2,1,1,5,0.4,Normal
+20,3,2,5,4.0,Brute Force
+3,3,2,5,0.6,Suspicious
+26,2,2,5,5.2,Brute Force
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+7,1,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+8,2,1,5,1.6,Suspicious
+29,4,1,5,5.8,Brute Force
+19,3,3,5,3.8,Brute Force
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+8,2,3,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+8,3,1,5,1.6,Suspicious
+23,3,1,5,4.6,Brute Force
+1,1,1,5,0.2,Normal
+30,1,2,5,6.0,Brute Force
+2,1,1,5,0.4,Normal
+20,1,1,5,4.0,Brute Force
+15,4,2,5,3.0,Brute Force
+2,2,1,5,0.4,Normal
+14,3,3,5,2.8,Brute Force
+13,2,3,5,2.6,Brute Force
+7,5,1,5,1.4,Suspicious
+13,3,3,5,2.6,Brute Force
+22,4,1,5,4.4,Brute Force
+2,2,2,5,0.4,Normal
+6,4,3,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+7,4,3,5,1.4,Suspicious
+10,2,3,5,2.0,Brute Force
+1,1,1,5,0.2,Normal
+3,3,1,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+8,3,1,5,1.6,Suspicious
+7,3,1,5,1.4,Suspicious
+24,2,3,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+6,5,1,5,1.2,Suspicious
+17,2,3,5,3.4,Brute Force
+29,3,3,5,5.8,Brute Force
+16,3,3,5,3.2,Brute Force
+2,2,1,5,0.4,Normal
+19,4,2,5,3.8,Brute Force
+14,4,2,5,2.8,Brute Force
+9,4,2,5,1.8,Suspicious
+5,4,1,5,1.0,Suspicious
+10,3,3,5,2.0,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,1,1,5,1.6,Suspicious
+4,3,2,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+10,4,3,5,2.0,Brute Force
+2,2,2,5,0.4,Normal
+4,4,1,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+9,4,1,5,1.8,Suspicious
+5,4,3,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+4,1,1,5,0.8,Suspicious
+4,1,1,5,0.8,Suspicious
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+3,1,3,5,0.6,Suspicious
+4,3,1,5,0.8,Suspicious
+15,1,1,5,3.0,Brute Force
+17,1,2,5,3.4,Brute Force
+12,4,3,5,2.4,Brute Force
+21,1,3,5,4.2,Brute Force
+16,3,2,5,3.2,Brute Force
+11,3,1,5,2.2,Brute Force
+4,2,3,5,0.8,Suspicious
+25,3,3,5,5.0,Brute Force
+1,1,1,5,0.2,Normal
+27,1,3,5,5.4,Brute Force
+3,1,3,5,0.6,Suspicious
+2,2,1,5,0.4,Normal
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+7,5,2,5,1.4,Suspicious
+2,2,2,5,0.4,Normal
+2,2,2,5,0.4,Normal
+6,2,1,5,1.2,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+24,2,3,5,4.8,Brute Force
+8,5,2,5,1.6,Suspicious
+13,2,1,5,2.6,Brute Force
+9,3,2,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+13,3,1,5,2.6,Brute Force
+1,1,1,5,0.2,Normal
+6,3,2,5,1.2,Suspicious
+5,5,1,5,1.0,Suspicious
+6,1,3,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+22,4,2,5,4.4,Brute Force
+16,1,2,5,3.2,Brute Force
+2,2,2,5,0.4,Normal
+4,2,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+18,4,1,5,3.6,Brute Force
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+6,4,1,5,1.2,Suspicious
+9,4,1,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+8,5,1,5,1.6,Suspicious
+18,3,3,5,3.6,Brute Force
+2,2,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+18,2,3,5,3.6,Brute Force
+22,3,3,5,4.4,Brute Force
+2,1,2,5,0.4,Normal
+10,2,1,5,2.0,Brute Force
+2,2,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+23,1,2,5,4.6,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+6,3,3,5,1.2,Suspicious
+9,5,3,5,1.8,Suspicious
+2,1,1,5,0.4,Normal
+5,4,2,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+14,4,2,5,2.8,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+19,3,1,5,3.8,Brute Force
+5,3,1,5,1.0,Suspicious
+12,2,1,5,2.4,Brute Force
+8,3,2,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+6,3,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+6,2,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+25,2,3,5,5.0,Brute Force
+6,4,2,5,1.2,Suspicious
+16,4,3,5,3.2,Brute Force
+4,2,1,5,0.8,Suspicious
+16,4,1,5,3.2,Brute Force
+1,1,1,5,0.2,Normal
+18,3,3,5,3.6,Brute Force
+6,2,3,5,1.2,Suspicious
+2,1,1,5,0.4,Normal
+29,4,2,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+4,4,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+25,1,1,5,5.0,Brute Force
+4,3,2,5,0.8,Suspicious
+28,2,2,5,5.6,Brute Force
+17,2,3,5,3.4,Brute Force
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+9,5,3,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+19,2,1,5,3.8,Brute Force
+7,4,1,5,1.4,Suspicious
+19,1,3,5,3.8,Brute Force
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+9,5,3,5,1.8,Suspicious
+28,2,3,5,5.6,Brute Force
+17,3,1,5,3.4,Brute Force
+7,4,3,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+5,5,2,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+28,3,3,5,5.6,Brute Force
+2,2,2,5,0.4,Normal
+5,4,3,5,1.0,Suspicious
+5,2,3,5,1.0,Suspicious
+6,5,3,5,1.2,Suspicious
+27,3,1,5,5.4,Brute Force
+15,1,2,5,3.0,Brute Force
+9,4,2,5,1.8,Suspicious
+4,3,3,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+24,4,3,5,4.8,Brute Force
+29,4,1,5,5.8,Brute Force
+6,2,3,5,1.2,Suspicious
+6,2,3,5,1.2,Suspicious
+7,2,1,5,1.4,Suspicious
+25,1,2,5,5.0,Brute Force
+8,2,1,5,1.6,Suspicious
+2,2,1,5,0.4,Normal
+2,1,2,5,0.4,Normal
+29,2,3,5,5.8,Brute Force
+3,1,2,5,0.6,Suspicious
+4,2,3,5,0.8,Suspicious
+19,2,3,5,3.8,Brute Force
+28,4,2,5,5.6,Brute Force
+6,1,2,5,1.2,Suspicious
+27,1,3,5,5.4,Brute Force
+6,5,3,5,1.2,Suspicious
+13,1,1,5,2.6,Brute Force
+5,2,1,5,1.0,Suspicious
+2,2,2,5,0.4,Normal
+8,3,1,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,3,3,5,1.6,Suspicious
+9,2,1,5,1.8,Suspicious
+30,1,2,5,6.0,Brute Force
+13,4,2,5,2.6,Brute Force
+29,2,3,5,5.8,Brute Force
+7,1,3,5,1.4,Suspicious
+14,1,2,5,2.8,Brute Force
+29,4,2,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+22,1,3,5,4.4,Brute Force
+17,2,2,5,3.4,Brute Force
+5,3,2,5,1.0,Suspicious
+9,4,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+4,2,3,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+6,5,2,5,1.2,Suspicious
+8,2,1,5,1.6,Suspicious
+22,1,3,5,4.4,Brute Force
+1,1,1,5,0.2,Normal
+2,2,1,5,0.4,Normal
+28,2,1,5,5.6,Brute Force
+21,4,1,5,4.2,Brute Force
+3,1,1,5,0.6,Suspicious
+9,1,1,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+15,1,3,5,3.0,Brute Force
+7,4,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+4,1,3,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+27,3,2,5,5.4,Brute Force
+24,3,2,5,4.8,Brute Force
+4,4,2,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+8,5,3,5,1.6,Suspicious
+4,4,3,5,0.8,Suspicious
+2,1,1,5,0.4,Normal
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,1,1,5,0.4,Normal
+28,3,2,5,5.6,Brute Force
+22,3,2,5,4.4,Brute Force
+18,3,1,5,3.6,Brute Force
+2,1,2,5,0.4,Normal
+29,4,1,5,5.8,Brute Force
+25,1,1,5,5.0,Brute Force
+2,2,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+7,3,3,5,1.4,Suspicious
+23,2,1,5,4.6,Brute Force
+3,1,1,5,0.6,Suspicious
+19,2,2,5,3.8,Brute Force
+9,5,2,5,1.8,Suspicious
+2,2,1,5,0.4,Normal
+6,4,1,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+7,3,1,5,1.4,Suspicious
+28,3,2,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+4,1,1,5,0.8,Suspicious
+2,2,2,5,0.4,Normal
+8,2,2,5,1.6,Suspicious
+9,3,2,5,1.8,Suspicious
+27,3,3,5,5.4,Brute Force
+11,2,3,5,2.2,Brute Force
+25,3,3,5,5.0,Brute Force
+13,2,2,5,2.6,Brute Force
+16,1,1,5,3.2,Brute Force
+8,2,3,5,1.6,Suspicious
+1,1,1,5,0.2,Normal
+14,2,2,5,2.8,Brute Force
+2,2,2,5,0.4,Normal
+23,2,2,5,4.6,Brute Force
+2,1,1,5,0.4,Normal
+11,4,2,5,2.2,Brute Force
+5,3,2,5,1.0,Suspicious
+8,3,3,5,1.6,Suspicious
+28,2,2,5,5.6,Brute Force
+9,2,2,5,1.8,Suspicious
+3,2,1,5,0.6,Suspicious
+3,2,3,5,0.6,Suspicious
+2,2,2,5,0.4,Normal
+5,1,2,5,1.0,Suspicious
+4,4,2,5,0.8,Suspicious
+22,1,1,5,4.4,Brute Force
+17,2,1,5,3.4,Brute Force
+1,1,1,5,0.2,Normal
+9,4,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+29,1,3,5,5.8,Brute Force
+1,1,1,5,0.2,Normal
+5,5,3,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+17,1,3,5,3.4,Brute Force
+6,3,3,5,1.2,Suspicious
+5,5,1,5,1.0,Suspicious
+2,2,1,5,0.4,Normal
+7,1,1,5,1.4,Suspicious
+8,5,2,5,1.6,Suspicious
+2,1,1,5,0.4,Normal
+6,5,3,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+8,2,1,5,1.6,Suspicious
+9,4,2,5,1.8,Suspicious
+6,3,2,5,1.2,Suspicious
+23,2,1,5,4.6,Brute Force
+30,1,3,5,6.0,Brute Force
+29,1,1,5,5.8,Brute Force
+30,2,3,5,6.0,Brute Force
+7,4,2,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,2,2,5,0.4,Normal
+25,1,2,5,5.0,Brute Force
+4,4,1,5,0.8,Suspicious
+1,1,1,5,0.2,Normal
+29,4,3,5,5.8,Brute Force
+28,4,1,5,5.6,Brute Force
+9,2,1,5,1.8,Suspicious
+2,2,2,5,0.4,Normal
+17,2,2,5,3.4,Brute Force
+16,3,2,5,3.2,Brute Force
+8,4,2,5,1.6,Suspicious
+3,3,2,5,0.6,Suspicious
+6,2,2,5,1.2,Suspicious
+5,5,1,5,1.0,Suspicious
+7,5,1,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+6,3,2,5,1.2,Suspicious
+16,1,3,5,3.2,Brute Force
+2,1,1,5,0.4,Normal
+24,1,1,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+7,2,2,5,1.4,Suspicious
+19,1,2,5,3.8,Brute Force
+9,2,1,5,1.8,Suspicious
+5,2,2,5,1.0,Suspicious
+8,2,2,5,1.6,Suspicious
+30,3,2,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+7,1,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+24,4,1,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+7,1,1,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+28,3,1,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+5,5,2,5,1.0,Suspicious
+1,1,1,5,0.2,Normal
+11,2,2,5,2.2,Brute Force
+12,3,2,5,2.4,Brute Force
+15,4,3,5,3.0,Brute Force
+28,2,3,5,5.6,Brute Force
+9,2,3,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+4,3,2,5,0.8,Suspicious
+2,2,1,5,0.4,Normal
+16,2,1,5,3.2,Brute Force
+7,3,2,5,1.4,Suspicious
+2,2,2,5,0.4,Normal
+7,4,3,5,1.4,Suspicious
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+8,4,3,5,1.6,Suspicious
+8,1,3,5,1.6,Suspicious
+8,1,1,5,1.6,Suspicious
+14,1,2,5,2.8,Brute Force
+5,4,3,5,1.0,Suspicious
+5,3,1,5,1.0,Suspicious
+6,4,1,5,1.2,Suspicious
+7,2,2,5,1.4,Suspicious
+7,1,2,5,1.4,Suspicious
+4,4,1,5,0.8,Suspicious
+8,3,1,5,1.6,Suspicious
+19,2,2,5,3.8,Brute Force
+23,4,3,5,4.6,Brute Force
+3,2,2,5,0.6,Suspicious
+1,1,1,5,0.2,Normal
+28,3,2,5,5.6,Brute Force
+1,1,1,5,0.2,Normal
+8,4,2,5,1.6,Suspicious
+24,1,2,5,4.8,Brute Force
+7,1,2,5,1.4,Suspicious
+5,4,3,5,1.0,Suspicious
+2,1,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+17,4,3,5,3.4,Brute Force
+4,1,2,5,0.8,Suspicious
+13,1,3,5,2.6,Brute Force
+1,1,1,5,0.2,Normal
+17,1,1,5,3.4,Brute Force
+7,4,1,5,1.4,Suspicious
+8,4,3,5,1.6,Suspicious
+6,3,3,5,1.2,Suspicious
+1,1,1,5,0.2,Normal
+8,4,2,5,1.6,Suspicious
+2,1,2,5,0.4,Normal
+8,1,1,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+2,1,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+2,1,2,5,0.4,Normal
+24,4,2,5,4.8,Brute Force
+30,2,1,5,6.0,Brute Force
+19,4,2,5,3.8,Brute Force
+7,4,1,5,1.4,Suspicious
+27,4,3,5,5.4,Brute Force
+8,3,2,5,1.6,Suspicious
+6,4,2,5,1.2,Suspicious
+16,3,1,5,3.2,Brute Force
+20,1,3,5,4.0,Brute Force
+6,1,3,5,1.2,Suspicious
+16,2,2,5,3.2,Brute Force
+20,2,2,5,4.0,Brute Force
+7,2,3,5,1.4,Suspicious
+28,2,3,5,5.6,Brute Force
+8,5,1,5,1.6,Suspicious
+2,2,2,5,0.4,Normal
+5,4,3,5,1.0,Suspicious
+25,1,1,5,5.0,Brute Force
+21,3,2,5,4.2,Brute Force
+17,4,3,5,3.4,Brute Force
+27,3,1,5,5.4,Brute Force
+30,4,1,5,6.0,Brute Force
+6,2,3,5,1.2,Suspicious
+19,1,2,5,3.8,Brute Force
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+29,3,2,5,5.8,Brute Force
+19,4,1,5,3.8,Brute Force
+7,4,3,5,1.4,Suspicious
+2,1,1,5,0.4,Normal
+1,1,1,5,0.2,Normal
+12,2,2,5,2.4,Brute Force
+13,3,2,5,2.6,Brute Force
+21,1,3,5,4.2,Brute Force
+1,1,1,5,0.2,Normal
+7,2,2,5,1.4,Suspicious
+30,3,3,5,6.0,Brute Force
+1,1,1,5,0.2,Normal
+9,4,1,5,1.8,Suspicious
+9,1,2,5,1.8,Suspicious
+1,1,1,5,0.2,Normal
+8,1,1,5,1.6,Suspicious
+24,3,3,5,4.8,Brute Force
+1,1,1,5,0.2,Normal
+16,2,1,5,3.2,Brute Force
+22,2,3,5,4.4,Brute Force
+2,2,2,5,0.4,Normal
+3,3,1,5,0.6,Suspicious
+15,1,2,5,3.0,Brute Force
+6,4,1,5,1.2,Suspicious
+22,3,2,5,4.4,Brute Force
+9,3,1,5,1.8,Suspicious
+3,3,3,5,0.6,Suspicious
+10,3,3,5,2.0,Brute Force
+6,2,3,5,1.2,Suspicious
+25,2,3,5,5.0,Brute Force
+2,1,1,5,0.4,Normal
+2,2,2,5,0.4,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+1,1,1,5,0.2,Normal
+21,1,2,5,4.2,Brute Force
+9,3,1,5,1.8,Suspicious
+10,3,2,5,2.0,Brute Force
+16,1,1,5,3.2,Brute Force
+1,1,1,5,0.2,Normal
+30,4,2,5,6.0,Brute Force
+7,5,3,5,1.4,Suspicious
+7,4,1,5,1.4,Suspicious
